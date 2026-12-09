@@ -1,0 +1,1004 @@
+Order_ID,Order_Date,Region,Category,Product,Quantity,Unit_Price,Discount,Sales_Channel
+ORD0001,2025-03-29,North,Beauty,Face Wash,1,716.0,0.0,Marketplace
+ORD0002,2025-09-10,West,Sports,Cricket Bat,2,959.0,0.1,Website
+ORD0003,2025-12-30,East,Electronics,Smartwatch,2,2847.0,0.1,Website
+ORD0004,2025-09-22,South,Home & Kitchen,Mixer,2,1697.0,0.1,Website
+ORD0005,2025-01-02,South,Clothing,Sneakers,1,1275.0,0.1,Mobile App
+ORD0006,2025-09-27,East,Clothing,Sneakers,1,2949.0,0.05,Marketplace
+ORD0007,2025-02-10,North,Beauty,Face Wash,4,1041.0,0.0,Marketplace
+ORD0008,2025-05-19,East,Sports,Yoga Mat,1,3195.0,0.0,Website
+ORD0009,2025-09-25,South,Home & Kitchen,Bedsheet,3,3465.0,0.15,Website
+ORD0010,2025-08-06,East,Sports,Football,2,3190.0,0.1,Marketplace
+ORD0011,2025-08-10,North,Home & Kitchen,Mixer,2,3190.0,0.05,Marketplace
+ORD0012,2025-03-03,North,Sports,Football,3,3125.0,0.1,Website
+ORD0013,2025-08-19,South,Beauty,Perfume,1,1913.0,0.0,Website
+ORD0014,2025-05-17,South,Electronics,Headphones,2,3475.0,0.05,Website
+ORD0015,2025-04-23,South,Electronics,Smartwatch,1,1463.0,0.1,Website
+ORD0016,2025-08-08,South,Clothing,Sneakers,1,2136.0,0.2,Marketplace
+ORD0017,2025-07-17,West,Sports,Dumbbells,4,2207.0,0.05,Marketplace
+ORD0018,2025-04-08,,Beauty,Shampoo,3,543.0,0.05,Mobile App
+ORD0019,2025-12-12,East,Home & Kitchen,Bedsheet,1,586.0,0.0,Marketplace
+ORD0020,2025-12-26,North,Home & Kitchen,Water Bottle,2,3376.0,0.05,Marketplace
+ORD0021,2025-03-01,North,Beauty,Face Wash,1,2037.0,0.15,Mobile App
+ORD0022,2025-05-11,West,Electronics,Mouse,4,5348.0,0.1,Mobile App
+ORD0023,2025-04-09,North,Electronics,Mouse,3,2448.0,0.0,Website
+ORD0024,2025-10-04,West,Clothing,Sneakers,1,1456.0,0.0,Marketplace
+ORD0025,2025-02-07,South,Home & Kitchen,Mixer,1,1354.0,0.0,Website
+ORD0026,2025-11-13,West,Home & Kitchen,Cookware Set,4,2731.0,0.0,Marketplace
+ORD0027,2025-08-21,North,Beauty,Shampoo,3,1319.0,0.05,Website
+ORD0028,2025-06-10,West,Electronics,Keyboard,4,3970.0,0.0,Marketplace
+ORD0029,2025-05-07,East,Clothing,T-Shirt,1,1846.0,0.05,Mobile App
+ORD0030,2025-01-13,West,Clothing,Jeans,2,2000.0,0.0,Mobile App
+ORD0031,2025-04-02,South,Electronics,Mouse,3,3168.0,0.0,Mobile App
+ORD0032,2025-02-23,East,Home & Kitchen,Mixer,1,2597.0,0.15,Website
+ORD0033,2025-12-16,East,Electronics,Mouse,3,3851.0,0.0,Marketplace
+ORD0034,2025-10-02,West,Beauty,Perfume,5,1932.0,0.05,Mobile App
+ORD0035,2025-05-02,North,Clothing,T-Shirt,1,1650.0,0.0,Marketplace
+ORD0036,2025-03-10,South,Clothing,Sneakers,2,987.0,0.1,Website
+ORD0037,2025-04-04,South,Home & Kitchen,Water Bottle,2,3557.0,0.0,Mobile App
+ORD0038,2025-08-10,North,Beauty,Face Wash,2,800.0,0.0,Marketplace
+ORD0039,2025-01-16,West,Clothing,Jeans,4,2989.0,0.1,Marketplace
+ORD0040,2025-02-02,North,Clothing,T-Shirt,3,1351.0,0.1,Website
+ORD0041,2025-09-10,East,Home & Kitchen,Bedsheet,4,684.0,0.05,Mobile App
+ORD0042,2025-07-15,South,Home & Kitchen,Bedsheet,1,3469.0,0.0,Website
+ORD0043,2025-08-15,North,Clothing,T-Shirt,4,1175.0,0.1,Marketplace
+ORD0044,2025-12-21,North,Beauty,Moisturizer,1,286.0,0.1,Mobile App
+ORD0045,2025-08-21,East,Electronics,Headphones,2,1528.0,0.0,Website
+ORD0046,2025-02-22,East,Beauty,Moisturizer,2,1134.0,0.0,Website
+ORD0047,2025-08-09,East,Sports,Yoga Mat,2,1656.0,0.1,Marketplace
+ORD0048,2025-10-10,South,Clothing,Jacket,1,2042.0,0.0,Mobile App
+ORD0049,2025-11-23,North,Sports,Yoga Mat,1,1865.0,0.15,Website
+ORD0050,2025-12-12,East,Beauty,Perfume,1,1455.0,0.05,Marketplace
+ORD0051,2025-01-01,East,Home & Kitchen,Mixer,1,2083.0,0.15,Website
+ORD0052,2025-02-13,North,Beauty,Moisturizer,1,1183.0,0.2,Website
+ORD0053,2025-01-20,North,Sports,Football,3,2199.0,0.1,Mobile App
+ORD0054,2025-09-29,West,Electronics,Headphones,2,4286.0,0.2,Mobile App
+ORD0055,2025-01-28,West,Beauty,Perfume,2,339.0,0.0,Website
+ORD0056,2025-09-10,South,Electronics,Mouse,5,,0.15,Mobile App
+ORD0057,2025-10-16,South,Home & Kitchen,Water Bottle,2,409.0,0.0,Website
+ORD0058,2025-04-15,East,Clothing,Sneakers,5,562.0,0.0,Marketplace
+ORD0059,2025-01-23,North,Electronics,Headphones,1,5413.0,0.15,Website
+ORD0060,2025-10-15,South,Sports,Cricket Bat,3,1969.0,0.15,Marketplace
+ORD0061,2025-08-10,East,Clothing,Jeans,2,1270.0,0.1,Website
+ORD0062,2025-07-11,West,Electronics,Mouse,2,4078.0,0.0,Mobile App
+ORD0063,2025-12-01,West,Clothing,Jeans,2,2982.0,0.05,Mobile App
+ORD0064,2025-03-10,South,Clothing,Jacket,2,637.0,0.0,Mobile App
+ORD0065,2025-12-02,East,Sports,Cricket Bat,1,1260.0,0.05,Marketplace
+ORD0066,2025-03-02,South,Beauty,Perfume,2,916.0,0.2,Marketplace
+ORD0067,2025-08-21,West,Home & Kitchen,Mixer,1,2981.0,0.0,Mobile App
+ORD0068,2025-02-17,North,Clothing,T-Shirt,2,2594.0,0.0,Website
+ORD0069,2025-02-25,South,Clothing,Sneakers,3,2390.0,0.05,Mobile App
+ORD0070,2025-01-07,East,Clothing,Sneakers,1,864.0,0.0,Marketplace
+ORD0071,2025-07-21,East,Home & Kitchen,Bedsheet,1,3486.0,0.05,Website
+ORD0072,2025-08-21,North,Electronics,Smartwatch,1,925.0,0.05,Mobile App
+ORD0073,2025-08-14,East,Beauty,Shampoo,2,1791.0,0.1,Marketplace
+ORD0074,2025-01-04,South,Sports,Cricket Bat,2,2105.0,0.0,Marketplace
+ORD0075,2025-08-08,East,Electronics,Smartwatch,1,3390.0,0.15,Marketplace
+ORD0076,2025-06-22,West,Electronics,Keyboard,1,5842.0,0.1,Website
+ORD0077,2025-03-31,South,Clothing,Jeans,2,724.0,0.0,Mobile App
+ORD0078,2025-05-18,West,Sports,Cricket Bat,1,2539.0,0.0,Mobile App
+ORD0079,2025-04-04,East,Sports,Dumbbells,3,3458.0,0.05,Website
+ORD0080,2025-02-04,North,Sports,Cricket Bat,2,1660.0,0.0,Mobile App
+ORD0081,2025-06-14,North,Beauty,Perfume,3,2101.0,0.15,Marketplace
+ORD0082,2025-11-24,East,Home & Kitchen,Cookware Set,2,2172.0,0.1,Mobile App
+ORD0083,2025-11-05,West,Home & Kitchen,Mixer,1,2590.0,0.05,Marketplace
+ORD0084,2025-08-19,East,Home & Kitchen,Cookware Set,4,3971.0,0.05,Website
+ORD0085,2025-01-05,East,Electronics,Headphones,2,1750.0,0.1,Mobile App
+ORD0086,2025-06-22,South,Electronics,Keyboard,3,5710.0,0.05,Marketplace
+ORD0087,2025-11-26,West,Home & Kitchen,Bedsheet,2,3754.0,0.0,Mobile App
+ORD0088,2025-12-22,West,Clothing,Jeans,0,2688.0,0.15,Website
+ORD0089,2025-10-23,North,Sports,Dumbbells,2,1513.0,0.0,Mobile App
+ORD0090,2025-02-24,East,Home & Kitchen,Bedsheet,1,2867.0,0.0,Marketplace
+ORD0091,2025-03-31,East,Sports,Football,1,1074.0,0.05,Mobile App
+ORD0092,2025-06-28,South,Clothing,Jacket,1,2894.0,0.05,Website
+ORD0093,2025-02-18,East,Beauty,Moisturizer,1,911.0,0.0,Website
+ORD0094,2025-11-23,North,Beauty,Face Wash,1,1336.0,0.0,Website
+ORD0095,2025-01-19,South,Home & Kitchen,Bedsheet,3,3117.0,0.05,Website
+ORD0096,2025-09-21,North,Home & Kitchen,Bedsheet,2,2561.0,0.0,Marketplace
+ORD0097,2025-06-27,East,Home & Kitchen,Water Bottle,1,3851.0,0.0,Website
+ORD0098,2025-10-15,West,Electronics,Headphones,1,3290.0,0.2,Mobile App
+ORD0099,2025-01-07,South,Home & Kitchen,Water Bottle,1,2916.0,0.0,Marketplace
+ORD0100,2025-10-30,North,Electronics,Smartwatch,3,4495.0,0.1,Marketplace
+ORD0101,2025-08-14,North,Clothing,Jacket,1,895.0,0.1,Marketplace
+ORD0102,2025-07-28,South,Beauty,Moisturizer,3,985.0,0.05,Website
+ORD0103,2025-08-03,North,Clothing,T-Shirt,1,2551.0,0.0,Marketplace
+ORD0104,2025-04-27,South,Clothing,Sneakers,1,2581.0,0.1,Mobile App
+ORD0105,2025-11-05,East,Sports,Football,4,2815.0,0.1,Mobile App
+ORD0106,2025-06-30,West,Sports,Yoga Mat,1,1886.0,0.0,Marketplace
+ORD0107,2025-04-21,West,Clothing,T-Shirt,1,1636.0,0.05,Mobile App
+ORD0108,2025-06-03,South,Sports,Dumbbells,1,2526.0,0.0,Website
+ORD0109,2025-10-18,East,Electronics,Headphones,1,2040.0,0.05,Mobile App
+ORD0110,2025-11-26,North,Sports,Dumbbells,2,3364.0,0.0,Marketplace
+ORD0111,2025-07-17,West,Electronics,Smartwatch,1,4463.0,0.1,Website
+ORD0112,2025-10-09,North,Clothing,T-Shirt,2,988.0,0.1,Mobile App
+ORD0113,2025-03-23,East,Clothing,Jacket,1,636.0,0.15,Mobile App
+ORD0114,2025-04-08,East,Beauty,Shampoo,2,1432.0,0.0,Website
+ORD0115,2025-06-10,West,Home & Kitchen,Water Bottle,1,3998.0,0.1,Website
+ORD0116,2025-09-26,North,Clothing,Sneakers,1,1238.0,0.0,Mobile App
+ORD0117,2025-07-04,West,Home & Kitchen,Bedsheet,5,2432.0,0.05,Marketplace
+ORD0118,2025-11-20,South,Electronics,Keyboard,1,4230.0,0.0,Mobile App
+ORD0119,2025-03-02,North,Sports,Yoga Mat,1,2734.0,0.15,Marketplace
+ORD0120,2025-02-21,West,Beauty,Moisturizer,5,2118.0,0.0,Marketplace
+ORD0121,2025-08-29,South,Beauty,Face Wash,2,475.0,0.0,Marketplace
+ORD0122,2025-06-27,South,Sports,Yoga Mat,2,2413.0,0.05,Mobile App
+ORD0123,2025-03-09,South,Electronics,Mouse,3,4869.0,0.0,Website
+ORD0124,2025-01-09,East,Clothing,Jacket,3,1487.0,0.15,Website
+ORD0125,2025-02-06,West,Sports,Football,1,1699.0,0.05,Website
+ORD0126,2025-11-19,West,Beauty,Face Wash,5,567.0,0.15,Mobile App
+ORD0127,2025-10-31,North,Home & Kitchen,Mixer,1,3618.0,0.0,Website
+ORD0128,2025-02-14,South,Home & Kitchen,Mixer,2,2869.0,0.15,Website
+ORD0129,2025-07-25,North,Home & Kitchen,Bedsheet,3,3908.0,0.15,Website
+ORD0130,2025-12-20,West,Beauty,Shampoo,1,1506.0,0.0,Website
+ORD0131,2025-03-01,East,Home & Kitchen,Water Bottle,1,1656.0,0.0,Mobile App
+ORD0132,2025-07-12,South,Sports,Yoga Mat,3,2739.0,0.1,Mobile App
+ORD0133,2025-01-07,North,Home & Kitchen,Cookware Set,3,684.0,0.0,Marketplace
+ORD0134,2025-04-09,North,Electronics,Keyboard,1,4799.0,0.2,Website
+ORD0135,2025-04-02,North,Sports,Yoga Mat,1,3396.0,0.2,Website
+ORD0136,2025-01-15,South,Sports,Football,4,2030.0,0.05,Website
+ORD0137,2025-05-25,North,Home & Kitchen,Water Bottle,3,1694.0,0.0,Website
+ORD0138,2025-02-15,East,Home & Kitchen,Cookware Set,2,2363.0,0.15,Website
+ORD0139,2025-04-27,South,Electronics,Keyboard,2,2563.0,0.1,Marketplace
+ORD0140,2025-06-15,West,Sports,Yoga Mat,1,1889.0,0.2,Marketplace
+ORD0141,2025-03-17,North,Sports,Yoga Mat,3,1611.0,0.0,Mobile App
+ORD0142,2025-08-21,North,Beauty,Perfume,1,2293.0,0.05,Mobile App
+ORD0143,2025-05-23,South,Electronics,Headphones,1,1717.0,0.1,Mobile App
+ORD0144,2025-12-25,East,Beauty,Face Wash,4,2175.0,0.15,Website
+ORD0145,2025-01-07,East,Clothing,Sneakers,3,2383.0,0.1,Mobile App
+ORD0146,2025-01-12,East,Clothing,Jeans,2,1308.0,0.1,Website
+ORD0147,2025-11-05,East,Electronics,Headphones,2,4438.0,0.15,Marketplace
+ORD0148,2025-07-21,East,Beauty,Moisturizer,1,561.0,0.05,Marketplace
+ORD0149,2025-01-24,West,Sports,Yoga Mat,1,658.0,0.05,Website
+ORD0150,2025-12-20,West,Beauty,Perfume,1,857.0,0.0,Mobile App
+ORD0151,2025-05-11,North,Clothing,Sneakers,1,1254.0,0.05,Mobile App
+ORD0152,2025-01-14,South,Sports,Football,1,2122.0,0.1,Mobile App
+ORD0153,2025-08-19,North,Sports,Yoga Mat,1,880.0,0.05,Mobile App
+ORD0154,2025-06-13,North,Electronics,Smartwatch,1,827.0,0.0,Marketplace
+ORD0155,2025-09-14,North,Home & Kitchen,Cookware Set,1,2028.0,0.15,Marketplace
+ORD0156,2025-04-30,West,Beauty,Face Wash,1,2270.0,0.1,Marketplace
+ORD0157,2025-01-01,East,Beauty,Shampoo,1,1566.0,0.0,Marketplace
+ORD0158,2025-08-04,East,Sports,Yoga Mat,1,775.0,0.2,Marketplace
+ORD0159,2025-05-06,North,Clothing,T-Shirt,2,1746.0,0.0,Mobile App
+ORD0160,2025-12-24,North,Clothing,Sneakers,2,1864.0,0.0,Marketplace
+ORD0161,2025-03-17,East,Clothing,T-Shirt,3,2493.0,0.1,Website
+ORD0162,2025-03-14,North,Beauty,Face Wash,2,1259.0,0.0,Website
+ORD0163,2025-01-19,South,Electronics,Mouse,3,4628.0,0.15,Mobile App
+ORD0164,2025-08-01,East,Clothing,T-Shirt,3,1888.0,0.1,Website
+ORD0165,2025-04-12,South,Beauty,Moisturizer,1,554.0,0.05,Marketplace
+ORD0166,2025-10-31,South,Home & Kitchen,Water Bottle,2,3389.0,0.15,Mobile App
+ORD0167,2025-12-09,South,Beauty,Face Wash,3,553.0,0.1,Mobile App
+ORD0168,2025-05-04,East,Clothing,Sneakers,4,520.0,0.1,Website
+ORD0169,2025-02-21,South,Beauty,Shampoo,1,719.0,0.0,Marketplace
+ORD0170,2025-05-12,South,Sports,Football,2,501.0,0.0,Website
+ORD0171,2025-03-25,West,Home & Kitchen,Bedsheet,2,3406.0,0.15,Mobile App
+ORD0172,2025-01-26,North,Electronics,Mouse,1,3738.0,0.1,Marketplace
+ORD0173,2025-02-19,West,Clothing,Sneakers,1,2699.0,0.1,Marketplace
+ORD0174,2025-02-18,East,Beauty,Perfume,2,1712.0,0.0,Mobile App
+ORD0175,2025-03-18,North,Electronics,Smartwatch,2,1461.0,0.0,Website
+ORD0176,2025-03-09,South,Electronics,Keyboard,1,5158.0,0.15,Mobile App
+ORD0177,2025-03-14,West,Clothing,Sneakers,1,535.0,0.1,Website
+ORD0178,2025-06-09,North,Home & Kitchen,Cookware Set,1,3008.0,0.0,Mobile App
+ORD0179,2025-09-15,South,Clothing,Jacket,2,557.0,0.2,Website
+ORD0180,2025-11-07,West,Home & Kitchen,Cookware Set,1,1865.0,0.1,Mobile App
+ORD0181,2025-04-25,West,Electronics,Smartwatch,3,5552.0,0.0,Mobile App
+ORD0182,2025-08-19,West,Sports,Dumbbells,4,1607.0,0.1,Website
+ORD0183,2025-12-07,South,Sports,Dumbbells,2,3296.0,0.05,Marketplace
+ORD0184,2025-05-23,South,Electronics,Headphones,2,5730.0,0.0,Website
+ORD0185,2025-08-04,South,Beauty,Moisturizer,2,843.0,0.05,Mobile App
+ORD0186,2025-10-03,South,Home & Kitchen,Water Bottle,1,1828.0,0.0,Mobile App
+ORD0187,2025-01-25,North,Electronics,Keyboard,1,5059.0,0.1,Website
+ORD0188,2025-05-08,West,Clothing,Sneakers,2,1036.0,0.1,Website
+ORD0189,2025-03-01,East,Beauty,Moisturizer,1,2134.0,0.1,Marketplace
+ORD0190,2025-03-24,North,Home & Kitchen,Mixer,3,1089.0,0.1,Marketplace
+ORD0191,2025-09-17,East,Sports,Yoga Mat,3,3311.0,0.1,Website
+ORD0192,2025-03-04,North,Sports,Football,1,921.0,0.05,Marketplace
+ORD0193,2025-07-02,South,Sports,Football,1,2544.0,0.1,Mobile App
+ORD0194,2025-08-30,North,Home & Kitchen,Mixer,1,1846.0,0.0,Website
+ORD0195,2025-11-04,West,Sports,Cricket Bat,1,1199.0,0.1,Marketplace
+ORD0196,2025-08-09,West,Sports,Cricket Bat,1,1243.0,0.15,Website
+ORD0197,2025-05-10,West,Clothing,T-Shirt,4,604.0,0.15,Website
+ORD0198,2025-08-02,West,Electronics,Keyboard,4,4895.0,0.1,Website
+ORD0199,2025-06-01,North,Electronics,Mouse,2,2948.0,0.1,Website
+ORD0200,2025-01-28,East,Beauty,Face Wash,1,1924.0,0.1,Marketplace
+ORD0201,2025-12-03,East,Clothing,T-Shirt,2,1843.0,0.05,Website
+ORD0202,2025-04-29,South,Electronics,Keyboard,2,1762.0,0.1,Marketplace
+ORD0203,2025-06-09,East,Clothing,Jeans,3,2382.0,0.05,Mobile App
+ORD0204,2025-04-24,South,Home & Kitchen,Cookware Set,1,2088.0,0.1,Mobile App
+ORD0205,2025-02-08,North,Beauty,Face Wash,2,2419.0,0.0,Website
+ORD0206,2025-07-22,West,Clothing,T-Shirt,3,2427.0,0.1,Mobile App
+ORD0207,2025-02-19,East,Home & Kitchen,Mixer,4,2988.0,0.0,Marketplace
+ORD0208,2025-07-10,South,Home & Kitchen,Bedsheet,3,2868.0,0.05,Marketplace
+ORD0209,2025-01-03,North,Sports,Cricket Bat,3,2676.0,0.1,Marketplace
+ORD0210,2025-04-22,North,Clothing,Jeans,1,1928.0,0.1,Website
+ORD0211,2025-01-20,East,Beauty,Perfume,1,2247.0,0.1,Marketplace
+ORD0212,2025-06-03,North,Home & Kitchen,Mixer,1,1443.0,0.0,Mobile App
+ORD0213,2025-01-20,North,Sports,Cricket Bat,2,687.0,0.1,Marketplace
+ORD0214,2025-07-07,West,Beauty,Face Wash,2,411.0,0.1,Marketplace
+ORD0215,2025-04-27,East,Electronics,Smartwatch,1,5301.0,0.2,Marketplace
+ORD0216,2025-09-08,East,Sports,Dumbbells,1,1636.0,0.1,Marketplace
+ORD0217,2025-07-17,East,Electronics,Mouse,1,5056.0,0.1,Mobile App
+ORD0218,2025-09-16,North,Beauty,Shampoo,2,749.0,0.2,Marketplace
+ORD0219,2025-03-10,,Electronics,Keyboard,3,3557.0,0.05,Website
+ORD0220,2025-05-09,West,Beauty,Face Wash,1,1875.0,0.1,Website
+ORD0221,2025-02-05,North,Beauty,Moisturizer,1,437.0,0.1,Mobile App
+ORD0222,2025-12-02,West,Beauty,Moisturizer,1,2224.0,0.0,Mobile App
+ORD0223,2025-09-07,East,Clothing,T-Shirt,3,2336.0,0.0,Website
+ORD0224,2025-07-18,North,Sports,Dumbbells,1,1671.0,0.0,Mobile App
+ORD0225,2025-11-01,East,Clothing,Sneakers,3,2861.0,0.0,Marketplace
+ORD0226,2025-11-23,South,Electronics,Headphones,2,1224.0,0.0,Marketplace
+ORD0227,2025-06-26,North,Electronics,Headphones,5,1372.0,0.1,Mobile App
+ORD0228,2025-05-05,East,Clothing,T-Shirt,1,2037.0,0.05,Mobile App
+ORD0229,2025-10-04,West,Beauty,Perfume,3,2104.0,0.0,Mobile App
+ORD0230,2025-06-17,South,Beauty,Moisturizer,3,1999.0,0.15,Mobile App
+ORD0231,2025-06-16,West,Electronics,Smartwatch,2,4770.0,0.1,Marketplace
+ORD0232,2025-06-13,North,Electronics,Smartwatch,1,5202.0,0.1,Website
+ORD0233,2025-12-31,East,Electronics,Smartwatch,1,3085.0,0.0,Marketplace
+ORD0234,2025-06-25,East,Clothing,Jacket,5,2767.0,0.1,Website
+ORD0235,2025-01-16,North,Beauty,Moisturizer,2,1797.0,0.05,Marketplace
+ORD0236,2025-08-11,East,Sports,Football,1,1423.0,0.15,Marketplace
+ORD0237,2025-09-22,West,Home & Kitchen,Mixer,2,2339.0,0.2,Mobile App
+ORD0238,2025-10-13,South,Clothing,Jeans,2,1887.0,0.15,Website
+ORD0239,2025-11-10,East,Beauty,Perfume,1,290.0,0.05,Website
+ORD0240,2025-03-07,East,Electronics,Headphones,3,3709.0,0.1,Marketplace
+ORD0241,2025-10-30,South,Electronics,Mouse,1,5863.0,0.1,Marketplace
+ORD0242,2025-11-29,East,Sports,Football,3,892.0,0.1,Mobile App
+ORD0243,2025-07-09,East,Home & Kitchen,Mixer,3,1777.0,0.05,Marketplace
+ORD0244,2025-03-24,South,Home & Kitchen,Water Bottle,1,553.0,0.15,Marketplace
+ORD0245,2025-10-02,East,Home & Kitchen,Cookware Set,2,2620.0,0.05,Mobile App
+ORD0246,2025-08-15,North,Sports,Yoga Mat,1,2177.0,0.1,Marketplace
+ORD0247,2025-07-02,West,Electronics,Mouse,1,1787.0,0.0,Website
+ORD0248,2025-11-21,West,Electronics,Mouse,1,5954.0,0.05,Website
+ORD0249,2025-03-06,West,Home & Kitchen,Water Bottle,1,1747.0,0.0,Website
+ORD0250,2025-08-20,North,Beauty,Moisturizer,1,2323.0,0.05,Marketplace
+ORD0251,2025-03-08,South,Beauty,Face Wash,2,1021.0,0.1,Mobile App
+ORD0252,2025-08-06,East,Clothing,Jacket,2,1610.0,0.05,Marketplace
+ORD0253,2025-08-25,West,Beauty,Moisturizer,5,1116.0,0.05,Website
+ORD0254,2025-12-19,South,Sports,Yoga Mat,1,1054.0,0.15,Marketplace
+ORD0255,2025-02-10,North,Sports,Yoga Mat,2,1867.0,0.0,Website
+ORD0256,2025-11-29,East,Home & Kitchen,Bedsheet,2,796.0,0.0,Mobile App
+ORD0257,2025-08-28,North,Sports,Yoga Mat,1,1632.0,0.1,Website
+ORD0258,2025-06-24,West,Clothing,Jacket,4,1358.0,0.0,Mobile App
+ORD0259,2025-04-23,North,Clothing,Jeans,2,919.0,0.05,Mobile App
+ORD0260,2025-07-29,East,Home & Kitchen,Bedsheet,2,601.0,0.1,Mobile App
+ORD0261,2025-12-16,West,Electronics,Headphones,1,1570.0,0.15,Mobile App
+ORD0262,2025-02-18,East,Electronics,Headphones,1,3266.0,0.0,Marketplace
+ORD0263,2025-03-14,North,Electronics,Smartwatch,3,2619.0,0.05,Mobile App
+ORD0264,2025-02-10,East,Clothing,Jeans,1,2323.0,0.1,Marketplace
+ORD0265,2025-06-05,North,Home & Kitchen,Water Bottle,1,1803.0,0.05,Marketplace
+ORD0266,2025-05-06,East,Beauty,Face Wash,3,1163.0,0.0,Website
+ORD0267,2025-12-31,South,Electronics,Keyboard,3,1729.0,0.1,Website
+ORD0268,2025-05-05,East,Home & Kitchen,Bedsheet,4,762.0,0.0,Website
+ORD0269,2025-03-18,East,Clothing,T-Shirt,3,2231.0,0.2,Marketplace
+ORD0270,2025-11-05,East,Beauty,Face Wash,1,2182.0,0.0,Marketplace
+ORD0271,2025-01-21,West,Home & Kitchen,Bedsheet,1,3968.0,0.1,Marketplace
+ORD0272,2025-09-30,East,Beauty,Shampoo,1,2436.0,0.05,Mobile App
+ORD0273,2025-06-13,South,Electronics,Mouse,2,5060.0,0.05,Marketplace
+ORD0274,2025-07-03,West,Home & Kitchen,Mixer,2,3611.0,0.0,Website
+ORD0275,2025-07-02,South,Clothing,Sneakers,4,2694.0,0.15,Mobile App
+ORD0276,2025-08-30,North,Home & Kitchen,Mixer,2,2346.0,0.05,Marketplace
+ORD0277,2025-06-12,West,Sports,Cricket Bat,2,3319.0,0.15,Marketplace
+ORD0278,2025-11-19,East,Electronics,Mouse,3,3184.0,0.0,Website
+ORD0279,2025-02-23,South,Sports,Football,2,2249.0,0.1,Mobile App
+ORD0280,2025-10-09,North,Sports,Dumbbells,3,518.0,0.0,Marketplace
+ORD0281,2025-07-07,West,Home & Kitchen,Mixer,1,3358.0,0.1,Website
+ORD0282,2025-12-21,West,Electronics,Mouse,2,3975.0,0.0,Marketplace
+ORD0283,2025-05-25,East,Beauty,Face Wash,4,607.0,0.1,Mobile App
+ORD0284,2025-10-17,East,Clothing,Sneakers,2,1997.0,0.0,Marketplace
+ORD0285,2025-02-22,East,Home & Kitchen,Cookware Set,1,3360.0,0.0,Website
+ORD0286,2025-06-09,South,Electronics,Keyboard,1,982.0,0.0,Mobile App
+ORD0287,2025-07-24,East,Clothing,Sneakers,1,2955.0,0.05,Marketplace
+ORD0288,2025-03-20,North,Clothing,Sneakers,2,1349.0,0.1,Marketplace
+ORD0289,2025-11-21,West,Electronics,Keyboard,3,2609.0,0.05,Website
+ORD0290,2025-04-10,South,Sports,Dumbbells,1,2197.0,0.0,Marketplace
+ORD0291,2025-11-12,East,Home & Kitchen,Mixer,1,3138.0,0.1,Website
+ORD0292,2025-01-11,North,Clothing,Jacket,1,734.0,0.0,Marketplace
+ORD0293,2025-02-10,East,Electronics,Keyboard,1,2116.0,0.05,Marketplace
+ORD0294,2025-04-10,East,Clothing,Sneakers,1,1391.0,0.1,Mobile App
+ORD0295,2025-08-25,South,Electronics,Headphones,3,4693.0,0.1,Website
+ORD0296,2025-01-21,West,Beauty,Moisturizer,2,1071.0,0.1,Marketplace
+ORD0297,2025-01-13,North,Home & Kitchen,Mixer,1,2073.0,0.1,Mobile App
+ORD0298,2025-07-01,West,Clothing,Jeans,2,1174.0,0.05,Website
+ORD0299,2025-06-30,South,Home & Kitchen,Mixer,4,518.0,0.15,Marketplace
+ORD0300,2025-01-07,West,Electronics,Keyboard,1,4262.0,0.1,Website
+ORD0301,2025-09-21,North,Beauty,Perfume,2,556.0,0.05,Marketplace
+ORD0302,2025-06-06,South,Electronics,Mouse,2,4085.0,0.1,Mobile App
+ORD0303,2025-11-08,West,Beauty,Face Wash,2,1377.0,0.0,Mobile App
+ORD0304,2025-12-28,North,Home & Kitchen,Bedsheet,2,1952.0,0.0,Mobile App
+ORD0305,2025-06-24,West,Electronics,Keyboard,1,1260.0,0.15,Mobile App
+ORD0306,2025-02-23,North,Beauty,Face Wash,3,2093.0,0.05,Mobile App
+ORD0307,2025-03-03,South,Home & Kitchen,Cookware Set,1,2724.0,0.1,Mobile App
+ORD0308,2025-08-23,West,Clothing,Jeans,2,2257.0,0.05,Website
+ORD0309,2025-09-09,West,Electronics,Mouse,5,2346.0,0.1,Marketplace
+ORD0310,2025-06-03,South,Clothing,Jeans,2,2124.0,0.0,Marketplace
+ORD0311,2025-09-04,West,Sports,Football,1,3395.0,0.2,Website
+ORD0312,2025-03-29,South,Clothing,Sneakers,3,994.0,0.0,Mobile App
+ORD0313,2025-12-26,South,Sports,Cricket Bat,2,2251.0,0.15,Marketplace
+ORD0314,2025-09-22,South,Home & Kitchen,Cookware Set,1,3922.0,0.0,Marketplace
+ORD0315,2025-04-04,East,Home & Kitchen,Cookware Set,5,3052.0,0.0,Marketplace
+ORD0316,2025-04-01,South,Electronics,Smartwatch,2,3565.0,0.1,Website
+ORD0317,2025-07-12,North,Clothing,T-Shirt,1,1789.0,0.0,Mobile App
+ORD0318,2025-04-09,West,Clothing,Sneakers,1,2103.0,0.1,Mobile App
+ORD0319,2025-10-06,South,Home & Kitchen,Bedsheet,1,2601.0,0.1,Marketplace
+ORD0320,2025-11-20,South,Clothing,Sneakers,1,1891.0,0.0,Marketplace
+ORD0321,2025-01-24,South,Home & Kitchen,Mixer,2,2382.0,0.1,Marketplace
+ORD0322,2025-11-14,North,Clothing,T-Shirt,2,778.0,0.0,Website
+ORD0323,2025-07-31,East,Sports,Yoga Mat,1,2457.0,0.0,Marketplace
+ORD0324,2025-11-02,South,Beauty,Perfume,1,2238.0,0.05,Mobile App
+ORD0325,2025-11-06,North,Sports,Yoga Mat,1,3051.0,0.1,Website
+ORD0326,2025-05-19,West,Home & Kitchen,Bedsheet,2,842.0,0.05,Mobile App
+ORD0327,2025-10-19,North,Electronics,Headphones,2,952.0,0.05,Website
+ORD0328,2025-05-06,North,Clothing,Sneakers,1,2414.0,0.0,Website
+ORD0329,2025-01-03,North,Clothing,Jacket,1,1664.0,0.2,Marketplace
+ORD0330,2025-02-01,West,Electronics,Mouse,2,2956.0,0.0,Mobile App
+ORD0331,2025-09-04,West,Electronics,Smartwatch,3,4290.0,0.15,Marketplace
+ORD0332,2025-01-13,West,Sports,Football,2,1976.0,0.1,Mobile App
+ORD0333,2025-01-22,East,Home & Kitchen,Bedsheet,1,3560.0,0.0,Website
+ORD0334,2025-11-24,West,Sports,Dumbbells,1,1733.0,0.0,Website
+ORD0335,2025-01-05,North,Electronics,Mouse,1,3178.0,0.15,Mobile App
+ORD0336,2025-02-16,East,Sports,Cricket Bat,1,1225.0,0.0,Website
+ORD0337,2025-01-29,West,Sports,Dumbbells,2,2345.0,0.1,Mobile App
+ORD0338,2025-06-18,North,Clothing,T-Shirt,5,2564.0,0.2,Mobile App
+ORD0339,2025-07-27,South,Clothing,Sneakers,1,2212.0,0.05,Mobile App
+ORD0340,2025-04-18,East,Clothing,Jacket,2,1168.0,0.0,Marketplace
+ORD0341,2025-04-10,East,Clothing,Jeans,2,1806.0,0.1,Mobile App
+ORD0342,2025-09-05,South,Sports,Dumbbells,4,1161.0,0.15,Mobile App
+ORD0343,2025-03-24,North,Electronics,Headphones,1,3728.0,0.05,Mobile App
+ORD0344,2025-10-10,South,Beauty,Face Wash,3,1439.0,0.05,Mobile App
+ORD0345,2025-09-30,East,Home & Kitchen,Water Bottle,2,2826.0,0.1,Website
+ORD0346,2025-02-16,West,Electronics,Keyboard,2,4551.0,0.1,Marketplace
+ORD0347,2025-11-10,North,Electronics,Headphones,1,3146.0,0.1,Marketplace
+ORD0348,2025-03-18,West,Clothing,Jeans,4,1861.0,0.15,Mobile App
+ORD0349,2025-07-28,North,Home & Kitchen,Cookware Set,2,1002.0,0.1,Website
+ORD0350,2025-12-07,South,Home & Kitchen,Mixer,1,2996.0,0.1,Website
+ORD0351,2025-01-18,South,Clothing,Jacket,2,2541.0,0.1,Marketplace
+ORD0352,2025-07-26,North,Home & Kitchen,Cookware Set,1,1274.0,0.15,Marketplace
+ORD0353,2025-07-21,West,Home & Kitchen,Cookware Set,1,3509.0,0.05,Website
+ORD0354,2025-10-10,West,Clothing,Jacket,2,1463.0,0.15,Mobile App
+ORD0355,2025-02-24,West,Electronics,Headphones,2,2713.0,0.0,Website
+ORD0356,2025-04-19,East,Beauty,Moisturizer,1,1486.0,0.05,Marketplace
+ORD0357,2025-06-09,South,Electronics,Keyboard,3,886.0,0.05,Marketplace
+ORD0358,2025-05-30,South,Sports,Yoga Mat,2,3167.0,0.05,Website
+ORD0359,2025-07-20,South,Electronics,Keyboard,1,1298.0,0.0,Marketplace
+ORD0360,2025-01-19,East,Home & Kitchen,Cookware Set,1,2810.0,0.05,Mobile App
+ORD0361,2025-09-02,West,Clothing,T-Shirt,1,2420.0,0.0,Website
+ORD0362,2025-04-13,North,Sports,Football,1,1530.0,0.1,Website
+ORD0363,2025-05-24,North,Electronics,Keyboard,3,1050.0,0.1,Mobile App
+ORD0364,2025-07-18,South,Beauty,Face Wash,2,1637.0,0.0,Website
+ORD0365,2025-02-17,South,Home & Kitchen,Bedsheet,3,538.0,0.15,Mobile App
+ORD0366,2025-02-14,South,Beauty,Shampoo,2,934.0,0.05,Marketplace
+ORD0367,2025-02-09,East,Beauty,Perfume,4,252.0,0.1,Marketplace
+ORD0368,2025-12-14,East,Beauty,Shampoo,1,1147.0,0.15,Mobile App
+ORD0369,2025-11-14,East,Sports,Dumbbells,2,2861.0,0.1,Mobile App
+ORD0370,2025-08-03,East,Beauty,Face Wash,1,1538.0,0.15,Marketplace
+ORD0371,2025-01-08,West,Sports,Dumbbells,3,2814.0,0.0,Marketplace
+ORD0372,2025-12-02,North,Electronics,Mouse,2,3233.0,0.1,Mobile App
+ORD0373,2025-08-27,East,Clothing,Jeans,1,1290.0,0.05,Mobile App
+ORD0374,2025-10-06,East,Home & Kitchen,Cookware Set,1,3315.0,0.15,Mobile App
+ORD0375,2025-04-06,East,Beauty,Moisturizer,2,1018.0,0.0,Marketplace
+ORD0376,2025-09-12,North,Sports,Dumbbells,1,2222.0,0.05,Marketplace
+ORD0377,2025-05-20,East,Sports,Cricket Bat,1,3235.0,0.15,Website
+ORD0378,2025-09-10,North,Home & Kitchen,Water Bottle,2,3306.0,0.0,Website
+ORD0379,2025-10-18,South,Home & Kitchen,Water Bottle,3,1349.0,0.0,Mobile App
+ORD0380,2025-05-05,South,Clothing,T-Shirt,3,1758.0,0.05,Marketplace
+ORD0381,2025-10-03,West,Electronics,Mouse,5,5278.0,0.05,Marketplace
+ORD0382,2025-09-03,North,Home & Kitchen,Cookware Set,1,1300.0,0.05,Mobile App
+ORD0383,2025-03-16,North,Beauty,Moisturizer,2,1840.0,0.05,Website
+ORD0384,2025-11-23,West,Electronics,Smartwatch,2,5896.0,0.1,Website
+ORD0385,2025-02-28,East,Beauty,Moisturizer,2,683.0,0.0,Marketplace
+ORD0386,2025-08-18,South,Beauty,Perfume,3,262.0,0.1,Mobile App
+ORD0387,2025-05-24,South,Clothing,Jacket,2,1552.0,0.1,Mobile App
+ORD0388,2025-03-29,West,Home & Kitchen,Bedsheet,2,1351.0,0.1,Marketplace
+ORD0389,2025-07-26,East,Electronics,Smartwatch,1,2628.0,0.1,Website
+ORD0390,2025-03-12,West,Beauty,Perfume,1,743.0,0.1,Mobile App
+ORD0391,2025-10-20,South,Clothing,Jacket,2,1405.0,0.0,Website
+ORD0392,2025-05-18,East,Beauty,Perfume,1,1366.0,0.0,Website
+ORD0393,2025-12-10,East,Beauty,Face Wash,1,1611.0,0.0,Marketplace
+ORD0394,2025-05-08,South,Clothing,Jacket,1,2643.0,0.1,Marketplace
+ORD0395,2025-07-03,South,Beauty,Perfume,1,1074.0,0.0,Website
+ORD0396,2025-11-15,East,Sports,Yoga Mat,2,2653.0,0.0,Marketplace
+ORD0397,2025-02-07,East,Sports,Yoga Mat,3,2748.0,0.05,Marketplace
+ORD0398,2025-12-31,North,Electronics,Smartwatch,3,3759.0,0.05,Website
+ORD0399,2025-02-08,West,Sports,Cricket Bat,2,2130.0,0.05,Website
+ORD0400,2025-05-11,North,Sports,Dumbbells,1,552.0,0.0,Mobile App
+ORD0401,2025-04-09,South,Clothing,Sneakers,1,571.0,0.05,Marketplace
+ORD0402,2025-08-01,South,Home & Kitchen,Water Bottle,2,707.0,0.0,Marketplace
+ORD0403,2025-09-30,West,Beauty,Face Wash,2,586.0,0.0,Mobile App
+ORD0404,2025-08-17,North,Clothing,Jacket,1,827.0,0.15,Website
+ORD0405,2025-08-09,South,Sports,Dumbbells,2,1370.0,0.15,Mobile App
+ORD0406,2025-06-29,South,Clothing,T-Shirt,2,2090.0,0.1,Marketplace
+ORD0407,2025-08-15,East,Sports,Football,2,1890.0,0.0,Mobile App
+ORD0408,2025-11-17,East,Electronics,Mouse,1,2304.0,0.0,Mobile App
+ORD0409,2025-02-25,South,Home & Kitchen,Bedsheet,2,2953.0,0.1,Mobile App
+ORD0410,2025-05-19,West,Clothing,Jeans,1,998.0,0.0,Website
+ORD0411,2025-05-27,West,Sports,Football,1,2542.0,0.1,Mobile App
+ORD0412,2025-10-15,North,Beauty,Moisturizer,2,2355.0,0.0,Website
+ORD0413,2025-07-29,West,Beauty,Shampoo,1,,0.0,Website
+ORD0414,2025-10-14,West,Beauty,Perfume,4,616.0,0.1,Marketplace
+ORD0415,2025-10-10,West,Sports,Yoga Mat,4,651.0,0.15,Website
+ORD0416,2025-06-25,East,Home & Kitchen,Water Bottle,3,3299.0,0.0,Website
+ORD0417,2025-10-21,North,Electronics,Keyboard,1,5044.0,0.0,Marketplace
+ORD0418,2025-03-11,North,Clothing,Jeans,1,1825.0,0.05,Marketplace
+ORD0419,2025-07-11,East,Beauty,Shampoo,1,988.0,0.05,Mobile App
+ORD0420,2025-06-30,East,Clothing,T-Shirt,4,702.0,0.0,Website
+ORD0421,2025-01-30,East,Home & Kitchen,Mixer,2,1994.0,0.0,Marketplace
+ORD0422,2025-04-13,East,Clothing,T-Shirt,2,1968.0,0.2,Mobile App
+ORD0423,2025-04-21,North,Sports,Dumbbells,1,777.0,0.0,Website
+ORD0424,2025-07-27,West,Electronics,Smartwatch,2,2249.0,0.05,Mobile App
+ORD0425,2025-06-12,South,Electronics,Headphones,2,1456.0,0.15,Mobile App
+ORD0426,2025-01-06,North,Sports,Football,3,1515.0,0.15,Mobile App
+ORD0427,2025-05-26,West,Clothing,T-Shirt,1,1485.0,0.1,Website
+ORD0428,2025-12-03,East,Electronics,Keyboard,3,3750.0,0.15,Marketplace
+ORD0429,2025-11-23,East,Beauty,Perfume,2,2193.0,0.05,Mobile App
+ORD0430,2025-11-20,West,Electronics,Smartwatch,1,4012.0,0.0,Marketplace
+ORD0431,2025-05-16,West,Beauty,Perfume,1,1467.0,0.0,Marketplace
+ORD0432,2025-05-05,North,Home & Kitchen,Bedsheet,4,3030.0,0.05,Marketplace
+ORD0433,2025-12-16,South,Clothing,Jeans,2,922.0,0.1,Mobile App
+ORD0434,2025-08-17,South,Sports,Cricket Bat,1,1947.0,0.05,Mobile App
+ORD0435,2025-10-24,East,Home & Kitchen,Bedsheet,1,1824.0,0.05,Website
+ORD0436,2025-01-03,North,Home & Kitchen,Cookware Set,1,3206.0,0.2,Marketplace
+ORD0437,2025-02-16,West,Electronics,Keyboard,1,1640.0,0.0,Marketplace
+ORD0438,2025-11-10,South,Electronics,Mouse,1,3215.0,0.1,Marketplace
+ORD0439,2025-08-02,North,Electronics,Headphones,2,915.0,0.0,Marketplace
+ORD0440,2025-01-18,East,Electronics,Mouse,1,5705.0,0.1,Website
+ORD0441,2025-03-17,West,Home & Kitchen,Cookware Set,4,890.0,0.0,Website
+ORD0442,2025-03-04,West,Beauty,Shampoo,1,2369.0,0.05,Website
+ORD0443,2025-10-19,West,Home & Kitchen,Mixer,1,2227.0,0.0,Mobile App
+ORD0444,2025-05-04,North,Sports,Football,3,1594.0,0.0,Website
+ORD0445,2025-11-07,West,Sports,Football,2,563.0,0.0,Website
+ORD0446,2025-02-03,North,Beauty,Face Wash,1,1199.0,0.0,Marketplace
+ORD0447,2025-04-26,East,Sports,Dumbbells,3,2438.0,0.1,Marketplace
+ORD0448,2025-06-14,South,Electronics,Mouse,2,1187.0,0.1,Mobile App
+ORD0449,2025-06-08,West,Beauty,Face Wash,5,829.0,0.0,Marketplace
+ORD0450,2025-05-10,South,Electronics,Headphones,3,2430.0,0.05,Website
+ORD0451,2025-11-02,West,Sports,Football,2,2551.0,0.1,Marketplace
+ORD0452,2025-04-18,East,Electronics,Headphones,2,1120.0,0.15,Mobile App
+ORD0453,2025-07-01,South,Home & Kitchen,Water Bottle,1,2937.0,0.0,Mobile App
+ORD0454,2025-12-27,South,Beauty,Face Wash,1,1057.0,0.1,Mobile App
+ORD0455,2025-06-09,South,Sports,Cricket Bat,1,2076.0,0.2,Website
+ORD0456,2025-06-25,West,Clothing,Sneakers,1,2381.0,0.15,Marketplace
+ORD0457,2025-07-13,North,Beauty,Moisturizer,1,1659.0,0.15,Marketplace
+ORD0458,2025-05-08,South,Beauty,Face Wash,2,2142.0,0.0,Mobile App
+ORD0459,2025-01-18,South,Beauty,Face Wash,1,1369.0,0.1,Marketplace
+ORD0460,2025-12-03,North,Sports,Football,1,1209.0,0.1,Marketplace
+ORD0461,2025-10-10,West,Sports,Football,1,1109.0,0.0,Marketplace
+ORD0462,2025-04-20,South,Home & Kitchen,Cookware Set,1,3758.0,0.1,Mobile App
+ORD0463,2025-08-07,North,Sports,Football,3,2464.0,0.2,Marketplace
+ORD0464,2025-04-09,West,Electronics,Mouse,1,5503.0,0.15,Mobile App
+ORD0465,2025-06-10,East,Home & Kitchen,Mixer,1,1105.0,0.0,Marketplace
+ORD0466,2025-10-02,South,Sports,Football,1,2295.0,0.05,Marketplace
+ORD0467,2025-12-08,East,Sports,Football,1,2658.0,0.1,Marketplace
+ORD0468,2025-07-30,West,Beauty,Perfume,4,1173.0,0.0,Marketplace
+ORD0469,2025-04-08,East,Home & Kitchen,Water Bottle,2,3113.0,0.15,Marketplace
+ORD0470,2025-09-20,East,Beauty,Moisturizer,2,577.0,0.0,Marketplace
+ORD0471,2025-03-29,West,Sports,Dumbbells,1,1944.0,0.0,Website
+ORD0472,2025-05-02,East,Sports,Yoga Mat,3,2003.0,0.1,Mobile App
+ORD0473,2025-01-29,East,Electronics,Smartwatch,3,4369.0,0.15,Website
+ORD0474,2025-04-03,North,Beauty,Moisturizer,1,969.0,0.05,Marketplace
+ORD0475,2025-03-28,North,Electronics,Smartwatch,1,1306.0,0.0,Mobile App
+ORD0476,2025-08-18,East,Electronics,Keyboard,1,5225.0,0.1,Website
+ORD0477,2025-09-17,North,Electronics,Mouse,1,1729.0,0.1,Marketplace
+ORD0478,2025-10-10,West,Clothing,T-Shirt,1,1419.0,0.0,Mobile App
+ORD0479,2025-02-08,North,Electronics,Keyboard,1,2236.0,0.05,Mobile App
+ORD0480,2025-03-28,South,Home & Kitchen,Cookware Set,2,1878.0,0.15,Website
+ORD0481,2025-02-02,South,Beauty,Perfume,3,1630.0,0.1,Website
+ORD0482,2025-06-10,East,Beauty,Moisturizer,2,654.0,0.15,Mobile App
+ORD0483,2025-07-05,North,Sports,Football,2,2206.0,0.05,Marketplace
+ORD0484,2025-05-14,South,Clothing,Jacket,3,1380.0,0.0,Website
+ORD0485,2025-04-29,North,Electronics,Headphones,1,5039.0,0.0,Website
+ORD0486,2025-09-28,East,Clothing,T-Shirt,3,2744.0,0.05,Website
+ORD0487,2025-03-18,North,Home & Kitchen,Bedsheet,1,428.0,0.05,Marketplace
+ORD0488,2025-02-14,West,Home & Kitchen,Water Bottle,1,574.0,0.0,Marketplace
+ORD0489,2025-04-12,South,Sports,Football,3,2874.0,0.0,Website
+ORD0490,2025-11-02,West,Electronics,Headphones,2,3113.0,0.0,Website
+ORD0491,2025-01-25,South,Electronics,Mouse,1,4717.0,0.1,Mobile App
+ORD0492,2025-04-21,North,Sports,Football,2,1579.0,0.05,Website
+ORD0493,2025-04-04,North,Beauty,Moisturizer,5,1153.0,0.1,Website
+ORD0494,2025-06-24,East,Sports,Yoga Mat,1,2538.0,0.0,Marketplace
+ORD0495,2025-01-14,South,Sports,Cricket Bat,2,1832.0,0.1,Website
+ORD0496,2025-10-16,East,Beauty,Perfume,1,688.0,0.1,Marketplace
+ORD0497,2025-05-30,West,Beauty,Face Wash,1,543.0,0.1,Marketplace
+ORD0498,2025-03-06,South,Beauty,Face Wash,1,2017.0,0.2,Marketplace
+ORD0499,2025-08-13,North,Home & Kitchen,Water Bottle,2,1581.0,0.0,Website
+ORD0500,2025-12-06,East,Home & Kitchen,Mixer,1,1079.0,0.05,Mobile App
+ORD0501,2025-09-03,North,Home & Kitchen,Mixer,2,2559.0,0.0,Website
+ORD0502,2025-03-16,South,Beauty,Face Wash,1,2431.0,0.0,Mobile App
+ORD0503,2025-12-10,North,Home & Kitchen,Bedsheet,2,545.0,0.05,Marketplace
+ORD0504,2025-08-09,East,Electronics,Mouse,1,4816.0,0.0,Marketplace
+ORD0505,2025-12-26,East,Home & Kitchen,Mixer,2,3513.0,0.0,Mobile App
+ORD0506,2025-02-08,East,Clothing,T-Shirt,2,2157.0,0.0,Mobile App
+ORD0507,2025-01-15,West,Clothing,Jeans,2,1455.0,0.15,Marketplace
+ORD0508,2025-10-03,East,Electronics,Headphones,3,2211.0,0.05,Mobile App
+ORD0509,2025-09-13,North,Clothing,T-Shirt,4,1618.0,0.0,Mobile App
+ORD0510,2025-03-14,West,Sports,Football,1,1048.0,0.0,Marketplace
+ORD0511,2025-06-06,South,Clothing,Jeans,1,2138.0,0.0,Mobile App
+ORD0512,2025-01-13,South,Home & Kitchen,Mixer,3,3195.0,0.1,Marketplace
+ORD0513,2025-11-11,West,Beauty,Moisturizer,2,1465.0,0.0,Marketplace
+ORD0514,2025-01-30,East,Electronics,Mouse,3,2315.0,0.1,Website
+ORD0515,2025-01-07,East,Electronics,Mouse,2,5127.0,0.0,Mobile App
+ORD0516,2025-06-01,East,Clothing,Sneakers,1,2762.0,0.05,Mobile App
+ORD0517,2025-06-25,North,Home & Kitchen,Cookware Set,1,1589.0,0.05,Mobile App
+ORD0518,2025-11-08,South,Home & Kitchen,Water Bottle,3,1750.0,0.1,Marketplace
+ORD0519,2025-06-21,East,Home & Kitchen,Bedsheet,1,2730.0,0.0,Website
+ORD0520,2025-08-15,West,Home & Kitchen,Bedsheet,2,2612.0,0.1,Website
+ORD0521,2025-04-05,North,Home & Kitchen,Water Bottle,4,3741.0,0.1,Marketplace
+ORD0522,2025-09-04,West,Clothing,Jeans,1,1858.0,0.15,Marketplace
+ORD0523,2025-08-29,North,Home & Kitchen,Cookware Set,4,751.0,0.2,Website
+ORD0524,2025-07-11,North,Clothing,Jeans,1,1388.0,0.05,Website
+ORD0525,2025-09-29,South,Home & Kitchen,Cookware Set,2,3044.0,0.0,Mobile App
+ORD0526,2025-03-22,East,Electronics,Smartwatch,2,1241.0,0.0,Website
+ORD0527,2025-07-04,South,Sports,Yoga Mat,4,2236.0,0.05,Website
+ORD0528,2025-01-18,East,Home & Kitchen,Water Bottle,2,556.0,0.0,Website
+ORD0529,2025-10-11,South,Electronics,Headphones,1,4131.0,0.1,Website
+ORD0530,2025-01-18,South,Beauty,Perfume,5,721.0,0.1,Website
+ORD0531,2025-10-13,South,Electronics,Headphones,2,5084.0,0.15,Mobile App
+ORD0532,2025-11-01,West,Clothing,Sneakers,5,2141.0,0.15,Mobile App
+ORD0533,2025-01-20,West,Home & Kitchen,Mixer,2,1854.0,0.0,Marketplace
+ORD0534,2025-11-12,East,Electronics,Keyboard,1,5431.0,0.1,Mobile App
+ORD0535,2025-09-04,South,Sports,Cricket Bat,5,2066.0,0.0,Website
+ORD0536,2025-12-07,North,Electronics,Smartwatch,3,2101.0,0.0,Mobile App
+ORD0537,2025-03-06,West,Sports,Yoga Mat,4,2203.0,0.0,Mobile App
+ORD0538,2025-01-16,East,Home & Kitchen,Mixer,3,2270.0,0.1,Marketplace
+ORD0539,2025-02-27,South,Clothing,Jeans,1,2361.0,0.0,Marketplace
+ORD0540,2025-08-07,North,Clothing,Jeans,1,1567.0,0.15,Website
+ORD0541,2025-02-03,North,Sports,Cricket Bat,3,2626.0,0.1,Website
+ORD0542,2025-09-27,West,Electronics,Smartwatch,2,2879.0,0.0,Mobile App
+ORD0543,2025-06-19,East,Clothing,Jacket,3,2263.0,0.2,Website
+ORD0544,2025-04-24,East,Home & Kitchen,Water Bottle,1,897.0,0.05,Website
+ORD0545,2025-04-27,South,Electronics,Smartwatch,1,3294.0,0.1,Website
+ORD0546,2025-11-14,West,Sports,Dumbbells,1,1875.0,0.05,Website
+ORD0547,2025-07-02,North,Beauty,Face Wash,1,1988.0,0.05,Mobile App
+ORD0548,2025-06-06,East,Sports,Yoga Mat,1,2052.0,0.05,Mobile App
+ORD0549,2025-12-12,West,Home & Kitchen,Water Bottle,2,2712.0,0.15,Mobile App
+ORD0550,2025-10-02,North,Electronics,Keyboard,1,4987.0,0.15,Website
+ORD0551,2025-11-04,West,Beauty,Face Wash,1,816.0,0.05,Website
+ORD0552,2025-12-14,South,Beauty,Perfume,1,393.0,0.1,Marketplace
+ORD0553,2025-03-09,North,Electronics,Keyboard,2,4985.0,0.05,Mobile App
+ORD0554,2025-03-19,West,Home & Kitchen,Cookware Set,1,1563.0,0.05,Mobile App
+ORD0555,2025-10-06,North,Clothing,Sneakers,1,2459.0,0.0,Mobile App
+ORD0556,2025-06-11,West,Beauty,Moisturizer,1,1785.0,0.1,Website
+ORD0557,2025-02-20,West,Sports,Dumbbells,1,1769.0,0.1,Marketplace
+ORD0558,2025-03-10,East,Home & Kitchen,Cookware Set,1,3540.0,0.15,Website
+ORD0559,2025-02-04,East,Sports,Yoga Mat,2,2141.0,0.1,Mobile App
+ORD0560,2025-08-11,East,Clothing,Sneakers,1,1045.0,0.0,Website
+ORD0561,2025-05-10,West,Beauty,Shampoo,2,463.0,0.1,Website
+ORD0562,2025-05-04,North,Clothing,Jeans,1,2854.0,0.0,Mobile App
+ORD0563,2025-12-08,North,Sports,Dumbbells,1,1251.0,0.05,Mobile App
+ORD0564,2025-11-26,East,Beauty,Perfume,1,1519.0,0.0,Mobile App
+ORD0565,2025-02-08,West,Clothing,Jeans,2,1419.0,0.1,Website
+ORD0566,2025-03-15,South,Home & Kitchen,Cookware Set,1,2799.0,0.0,Website
+ORD0567,2025-12-09,North,Beauty,Moisturizer,1,987.0,0.0,Marketplace
+ORD0568,2025-09-11,West,Electronics,Headphones,1,3076.0,0.1,Website
+ORD0569,2025-10-23,North,Beauty,Face Wash,1,443.0,0.1,Mobile App
+ORD0570,2025-02-03,North,Home & Kitchen,Cookware Set,2,1674.0,0.0,Website
+ORD0571,2025-04-14,East,Clothing,T-Shirt,2,1937.0,0.0,Mobile App
+ORD0572,2025-10-09,South,Clothing,Jacket,1,1631.0,0.1,Marketplace
+ORD0573,2025-05-23,South,Beauty,Face Wash,1,1442.0,0.0,Marketplace
+ORD0574,2025-05-31,North,Beauty,Perfume,1,1149.0,0.1,Website
+ORD0575,2025-07-08,East,Sports,Yoga Mat,1,3182.0,0.0,Marketplace
+ORD0576,2025-09-01,South,Sports,Cricket Bat,1,3071.0,0.05,Marketplace
+ORD0577,2025-11-20,North,Sports,Cricket Bat,4,3137.0,0.0,Website
+ORD0578,2025-08-09,East,Electronics,Mouse,4,4457.0,0.0,Mobile App
+ORD0579,2025-01-09,North,Home & Kitchen,Cookware Set,1,1203.0,0.1,Website
+ORD0580,2025-09-12,North,Clothing,Jacket,4,2156.0,0.05,Mobile App
+ORD0581,2025-06-23,South,Beauty,Moisturizer,4,500.0,0.15,Mobile App
+ORD0582,2025-07-18,East,Clothing,T-Shirt,1,1673.0,0.05,Mobile App
+ORD0583,2025-10-26,South,Electronics,Mouse,1,3229.0,0.0,Marketplace
+ORD0584,2025-07-14,South,Electronics,Mouse,1,4238.0,0.05,Website
+ORD0585,2025-07-05,East,Clothing,T-Shirt,5,1834.0,0.15,Mobile App
+ORD0586,2025-02-14,South,Sports,Dumbbells,1,832.0,0.1,Mobile App
+ORD0587,2025-07-13,North,Beauty,Perfume,2,1390.0,0.05,Marketplace
+ORD0588,2025-05-08,East,Clothing,Sneakers,2,730.0,0.05,Website
+ORD0589,2025-07-04,South,Electronics,Mouse,4,3949.0,0.1,Marketplace
+ORD0590,2025-10-19,South,Beauty,Face Wash,4,695.0,0.1,Mobile App
+ORD0591,2025-07-01,North,Electronics,Headphones,3,3066.0,0.2,Website
+ORD0592,2025-10-04,East,Sports,Cricket Bat,1,1716.0,0.1,Website
+ORD0593,2025-07-03,East,Home & Kitchen,Mixer,1,2403.0,0.0,Marketplace
+ORD0594,2025-04-28,East,Home & Kitchen,Mixer,2,2956.0,0.15,Mobile App
+ORD0595,2025-01-19,North,Clothing,Jacket,2,782.0,0.1,Website
+ORD0596,2025-06-07,West,Clothing,T-Shirt,4,2074.0,0.0,Website
+ORD0597,2025-07-29,North,Electronics,Mouse,2,4909.0,0.1,Mobile App
+ORD0598,2025-08-02,East,Home & Kitchen,Bedsheet,1,2699.0,0.0,Marketplace
+ORD0599,2025-04-06,South,Sports,Dumbbells,2,1570.0,0.0,Marketplace
+ORD0600,2025-09-11,South,Beauty,Moisturizer,1,1355.0,0.05,Marketplace
+ORD0601,2025-08-08,South,Beauty,Moisturizer,1,1528.0,0.2,Marketplace
+ORD0602,2025-06-15,East,Beauty,Perfume,1,1423.0,0.1,Marketplace
+ORD0603,2025-04-18,South,Electronics,Headphones,2,5073.0,0.1,Website
+ORD0604,2025-06-11,South,Beauty,Shampoo,2,2292.0,0.05,Mobile App
+ORD0605,2025-12-08,South,Sports,Cricket Bat,1,2486.0,0.15,Marketplace
+ORD0606,2025-05-18,East,Home & Kitchen,Mixer,1,1942.0,0.15,Website
+ORD0607,2025-06-01,East,Beauty,Moisturizer,3,526.0,0.15,Marketplace
+ORD0608,2025-11-20,South,Home & Kitchen,Water Bottle,1,709.0,0.05,Mobile App
+ORD0609,2025-03-18,West,Sports,Football,2,2524.0,0.2,Mobile App
+ORD0610,2025-08-04,North,Beauty,Perfume,2,1084.0,0.15,Marketplace
+ORD0611,2025-12-02,West,Sports,Yoga Mat,1,2900.0,0.05,Website
+ORD0612,2025-04-26,South,Home & Kitchen,Bedsheet,1,3286.0,0.05,Marketplace
+ORD0613,2025-07-18,East,Home & Kitchen,Mixer,2,2894.0,0.05,Website
+ORD0614,2025-08-02,West,Sports,Football,1,1689.0,0.15,Website
+ORD0615,2025-10-01,South,Beauty,Face Wash,3,1562.0,0.05,Mobile App
+ORD0616,2025-10-27,South,Sports,Yoga Mat,1,1181.0,0.05,Marketplace
+ORD0617,2025-06-30,East,Electronics,Mouse,1,962.0,0.1,Website
+ORD0618,2025-02-07,North,Beauty,Perfume,2,1699.0,0.0,Marketplace
+ORD0619,2025-07-01,North,Beauty,Moisturizer,4,600.0,0.15,Mobile App
+ORD0620,2025-01-21,East,Home & Kitchen,Bedsheet,5,428.0,0.1,Marketplace
+ORD0621,2025-04-13,North,Clothing,Jacket,1,2670.0,0.05,Website
+ORD0622,2025-03-10,North,Home & Kitchen,Cookware Set,2,609.0,0.1,Mobile App
+ORD0623,2025-08-06,North,Clothing,Sneakers,3,1001.0,0.15,Website
+ORD0624,2025-09-14,West,Sports,Cricket Bat,2,770.0,0.1,Website
+ORD0625,2025-03-31,South,Home & Kitchen,Water Bottle,2,607.0,0.1,Mobile App
+ORD0626,2025-12-07,West,Home & Kitchen,Cookware Set,3,1028.0,0.0,Mobile App
+ORD0627,2025-03-25,North,Clothing,T-Shirt,2,2189.0,0.0,Mobile App
+ORD0628,2025-01-14,North,Sports,Cricket Bat,4,2979.0,0.1,Website
+ORD0629,2025-08-08,West,Electronics,Headphones,1,5498.0,0.1,Marketplace
+ORD0630,2025-01-25,North,Sports,Yoga Mat,3,1581.0,0.0,Website
+ORD0631,2025-05-05,South,Home & Kitchen,Mixer,1,1064.0,0.15,Mobile App
+ORD0632,2025-01-24,West,Sports,Cricket Bat,1,1304.0,0.05,Website
+ORD0633,2025-11-07,East,Electronics,Headphones,1,5523.0,0.1,Mobile App
+ORD0634,2025-08-31,South,Beauty,Face Wash,4,1757.0,0.1,Marketplace
+ORD0635,2025-03-16,South,Electronics,Keyboard,2,2553.0,0.05,Mobile App
+ORD0636,2025-03-20,South,Electronics,Keyboard,1,5958.0,0.0,Website
+ORD0637,2025-10-13,South,Beauty,Perfume,2,1606.0,0.0,Website
+ORD0638,2025-06-30,West,Electronics,Mouse,1,2400.0,0.0,Website
+ORD0639,2025-04-13,East,Clothing,Jeans,1,2057.0,0.1,Marketplace
+ORD0640,2025-02-18,North,Sports,Cricket Bat,1,1596.0,0.05,Mobile App
+ORD0641,2025-07-30,East,Beauty,Perfume,2,2253.0,0.0,Website
+ORD0642,2025-04-16,,Clothing,Sneakers,1,1914.0,0.1,Mobile App
+ORD0643,2025-07-04,North,Home & Kitchen,Mixer,4,1328.0,0.0,Website
+ORD0644,2025-06-21,East,Clothing,Jeans,1,1181.0,0.0,Marketplace
+ORD0645,2025-09-12,West,Home & Kitchen,Bedsheet,3,2549.0,0.15,Mobile App
+ORD0646,2025-03-10,East,Electronics,Headphones,1,1686.0,0.1,Website
+ORD0647,2025-09-10,South,Electronics,Keyboard,1,5474.0,0.0,Website
+ORD0648,2025-11-07,East,Clothing,Jeans,5,1079.0,0.2,Website
+ORD0649,2025-04-20,North,Clothing,T-Shirt,1,530.0,0.05,Mobile App
+ORD0650,2025-02-24,East,Clothing,Sneakers,2,1182.0,0.0,Website
+ORD0651,2025-12-25,South,Home & Kitchen,Cookware Set,2,3145.0,0.1,Mobile App
+ORD0652,2025-09-12,North,Clothing,T-Shirt,2,2081.0,0.0,Mobile App
+ORD0653,2025-02-09,West,Clothing,T-Shirt,4,1798.0,0.0,Mobile App
+ORD0654,2025-01-16,East,Home & Kitchen,Cookware Set,2,568.0,0.0,Marketplace
+ORD0655,2025-09-26,West,Clothing,Sneakers,1,2408.0,0.0,Website
+ORD0656,2025-06-25,North,Home & Kitchen,Bedsheet,1,516.0,0.05,Website
+ORD0657,2025-11-26,North,Clothing,T-Shirt,3,605.0,0.1,Marketplace
+ORD0658,2025-04-14,South,Sports,Cricket Bat,4,1801.0,0.15,Website
+ORD0659,2025-08-14,East,Sports,Yoga Mat,1,1397.0,0.15,Mobile App
+ORD0660,2025-11-25,West,Clothing,Jacket,2,1203.0,0.05,Website
+ORD0661,2025-11-29,North,Home & Kitchen,Bedsheet,1,3562.0,0.15,Mobile App
+ORD0662,2025-01-29,East,Sports,Yoga Mat,1,2026.0,0.15,Mobile App
+ORD0663,2025-09-15,West,Beauty,Shampoo,1,1465.0,0.0,Marketplace
+ORD0664,2025-11-19,South,Clothing,Jeans,3,1718.0,0.0,Mobile App
+ORD0665,2025-02-13,West,Clothing,T-Shirt,2,1332.0,0.05,Website
+ORD0666,2025-09-05,South,Electronics,Smartwatch,2,3353.0,0.1,Mobile App
+ORD0667,2025-06-10,East,Sports,Yoga Mat,4,1461.0,0.05,Mobile App
+ORD0668,2025-01-02,East,Sports,Football,4,1116.0,0.0,Website
+ORD0669,2025-01-25,South,Sports,Cricket Bat,1,537.0,0.1,Website
+ORD0670,2025-11-09,East,Clothing,Jeans,1,1318.0,0.1,Marketplace
+ORD0671,2025-03-10,West,Beauty,Moisturizer,1,1199.0,0.1,Mobile App
+ORD0672,2025-12-31,South,Electronics,Mouse,2,1011.0,0.05,Marketplace
+ORD0673,2025-06-27,North,Electronics,Keyboard,4,1527.0,0.1,Marketplace
+ORD0674,2025-01-04,South,Clothing,Jacket,1,668.0,0.05,Website
+ORD0675,2025-10-04,North,Beauty,Shampoo,1,1352.0,0.0,Marketplace
+ORD0676,2025-03-18,South,Electronics,Smartwatch,4,3245.0,0.1,Marketplace
+ORD0677,2025-11-22,East,Electronics,Smartwatch,2,1896.0,0.15,Website
+ORD0678,2025-09-10,South,Clothing,Sneakers,2,1725.0,0.1,Marketplace
+ORD0679,2025-01-21,South,Electronics,Mouse,2,5913.0,0.0,Marketplace
+ORD0680,2025-11-13,South,Beauty,Perfume,1,1339.0,0.1,Marketplace
+ORD0681,2025-07-01,East,Beauty,Moisturizer,1,486.0,0.0,Mobile App
+ORD0682,2025-12-13,North,Clothing,Jacket,1,2259.0,0.15,Marketplace
+ORD0683,2025-12-28,South,Beauty,Moisturizer,1,569.0,0.0,Marketplace
+ORD0684,2025-01-15,East,Sports,Dumbbells,1,2647.0,0.1,Marketplace
+ORD0685,2025-08-02,South,Sports,Yoga Mat,3,770.0,0.1,Mobile App
+ORD0686,2025-10-01,East,Home & Kitchen,Cookware Set,2,2129.0,0.0,Mobile App
+ORD0687,2025-03-16,East,Clothing,Jeans,2,894.0,0.0,Website
+ORD0688,2025-05-31,North,Sports,Cricket Bat,2,2527.0,0.0,Website
+ORD0689,2025-12-19,West,Beauty,Perfume,2,350.0,0.0,Marketplace
+ORD0690,2025-08-25,South,Electronics,Mouse,1,3073.0,0.0,Mobile App
+ORD0691,2025-11-22,East,Sports,Yoga Mat,2,1476.0,0.0,Mobile App
+ORD0692,2025-08-02,South,Home & Kitchen,Cookware Set,1,2293.0,0.0,Website
+ORD0693,2025-08-22,East,Clothing,Sneakers,1,1167.0,0.15,Website
+ORD0694,2025-04-10,North,Clothing,Sneakers,2,2827.0,0.05,Website
+ORD0695,2025-01-07,East,Electronics,Keyboard,1,3974.0,0.1,Marketplace
+ORD0696,2025-06-05,North,Beauty,Shampoo,2,1637.0,0.1,Marketplace
+ORD0697,2025-11-19,East,Beauty,Shampoo,1,1513.0,0.1,Marketplace
+ORD0698,2025-10-31,North,Sports,Football,1,1638.0,0.1,Mobile App
+ORD0699,2025-11-20,East,Electronics,Mouse,1,3910.0,0.0,Marketplace
+ORD0700,2025-04-15,South,Beauty,Face Wash,2,2071.0,0.0,Marketplace
+ORD0701,2025-12-15,North,Clothing,Sneakers,5,2459.0,0.1,Mobile App
+ORD0702,2025-06-04,North,Clothing,Sneakers,2,1122.0,0.15,Marketplace
+ORD0703,2025-08-30,East,Beauty,Face Wash,1,386.0,0.1,Marketplace
+ORD0704,2025-06-25,West,Sports,Cricket Bat,3,1825.0,0.0,Marketplace
+ORD0705,2025-02-03,West,Home & Kitchen,Bedsheet,3,3269.0,0.0,Marketplace
+ORD0706,2025-04-23,North,Beauty,Shampoo,1,1647.0,0.0,Website
+ORD0707,2025-08-27,South,Sports,Cricket Bat,2,564.0,0.0,Mobile App
+ORD0708,2025-04-28,West,Electronics,Headphones,1,5802.0,0.1,Marketplace
+ORD0709,2025-09-25,West,Sports,Cricket Bat,1,3447.0,0.15,Marketplace
+ORD0710,2025-08-13,South,Sports,Dumbbells,2,2000.0,0.2,Website
+ORD0711,2025-08-20,North,Home & Kitchen,Bedsheet,2,630.0,0.2,Website
+ORD0712,2025-10-11,West,Clothing,T-Shirt,1,1156.0,0.05,Marketplace
+ORD0713,2025-04-19,East,Electronics,Mouse,4,2536.0,0.1,Website
+ORD0714,2025-03-08,South,Clothing,Jacket,1,2380.0,0.05,Website
+ORD0715,2025-07-23,West,Sports,Football,2,2529.0,0.0,Mobile App
+ORD0716,2025-04-24,West,Home & Kitchen,Water Bottle,1,3852.0,0.15,Website
+ORD0717,2025-10-27,West,Home & Kitchen,Water Bottle,1,3652.0,0.0,Marketplace
+ORD0718,2025-01-06,South,Electronics,Smartwatch,1,4809.0,0.1,Marketplace
+ORD0719,2025-09-01,South,Beauty,Shampoo,1,1665.0,0.05,Marketplace
+ORD0720,2025-10-06,North,Home & Kitchen,Cookware Set,3,1003.0,0.1,Mobile App
+ORD0721,2025-06-11,East,Home & Kitchen,Mixer,2,3850.0,0.0,Mobile App
+ORD0722,2025-11-14,East,Electronics,Smartwatch,1,2763.0,0.05,Mobile App
+ORD0723,2025-12-06,West,Electronics,Headphones,1,2241.0,0.0,Mobile App
+ORD0724,2025-09-24,South,Sports,Dumbbells,1,2506.0,0.0,Mobile App
+ORD0725,2025-02-09,East,Home & Kitchen,Mixer,2,756.0,0.1,Marketplace
+ORD0726,2025-06-29,West,Clothing,T-Shirt,2,2850.0,0.0,Marketplace
+ORD0727,2025-01-24,East,Electronics,Headphones,2,4009.0,0.0,Website
+ORD0728,2025-02-04,East,Clothing,T-Shirt,4,2772.0,0.0,Website
+ORD0729,2025-06-08,North,Sports,Football,1,1813.0,0.1,Mobile App
+ORD0730,2025-07-13,North,Sports,Football,2,2743.0,0.0,Marketplace
+ORD0731,2025-11-22,East,Sports,Yoga Mat,5,2106.0,0.15,Website
+ORD0732,2025-06-02,North,Home & Kitchen,Bedsheet,2,1749.0,0.5,Marketplace
+ORD0733,2025-02-21,East,Electronics,Smartwatch,1,891.0,0.1,Mobile App
+ORD0734,2025-06-02,South,Electronics,Keyboard,1,4749.0,0.0,Marketplace
+ORD0735,2025-06-03,East,Sports,Dumbbells,1,2008.0,0.0,Marketplace
+ORD0736,2025-08-08,West,Beauty,Face Wash,1,1417.0,0.0,Marketplace
+ORD0737,2025-05-21,North,Electronics,Smartwatch,4,1902.0,0.0,Website
+ORD0738,2025-04-04,East,Clothing,T-Shirt,3,2369.0,0.15,Marketplace
+ORD0739,2025-07-22,North,Beauty,Perfume,3,2474.0,0.15,Website
+ORD0740,2025-08-25,North,Clothing,Jeans,1,2903.0,0.1,Mobile App
+ORD0741,2025-04-16,North,Electronics,Keyboard,2,5768.0,0.05,Mobile App
+ORD0742,2025-05-21,South,Beauty,Moisturizer,3,1565.0,0.05,Website
+ORD0743,2025-07-17,East,Clothing,Sneakers,1,1810.0,0.1,Marketplace
+ORD0744,2025-03-23,West,Home & Kitchen,Bedsheet,1,1845.0,0.05,Website
+ORD0745,2025-10-17,West,Clothing,Sneakers,2,2457.0,0.0,Website
+ORD0746,2025-12-19,West,Home & Kitchen,Cookware Set,1,487.0,0.0,Mobile App
+ORD0747,2025-06-01,South,Beauty,Face Wash,1,1734.0,0.1,Mobile App
+ORD0748,2025-07-05,South,Clothing,Sneakers,1,1446.0,0.1,Marketplace
+ORD0749,2025-02-11,South,Clothing,Sneakers,2,2535.0,0.05,Mobile App
+ORD0750,2025-11-04,East,Clothing,Jacket,1,605.0,0.1,Website
+ORD0751,2025-04-15,West,Clothing,Jeans,3,2088.0,0.0,Mobile App
+ORD0752,2025-09-29,North,Clothing,Sneakers,1,2236.0,0.0,Marketplace
+ORD0753,2025-06-10,South,Sports,Football,3,2761.0,0.0,Mobile App
+ORD0754,2025-03-18,North,Beauty,Perfume,1,1777.0,0.1,Website
+ORD0755,2025-03-26,North,Clothing,T-Shirt,1,1990.0,0.2,Marketplace
+ORD0756,2025-10-08,East,Home & Kitchen,Mixer,2,3000.0,0.0,Website
+ORD0757,2025-01-14,West,Clothing,Jacket,2,724.0,0.05,Website
+ORD0758,2025-04-11,North,Clothing,Sneakers,1,2231.0,0.0,Marketplace
+ORD0759,2025-05-18,East,Clothing,Jeans,1,776.0,0.0,Website
+ORD0760,2025-01-01,North,Clothing,Sneakers,3,2901.0,0.05,Marketplace
+ORD0761,2025-05-03,West,Electronics,Mouse,4,3468.0,0.05,Marketplace
+ORD0762,2025-10-20,North,Electronics,Smartwatch,4,1716.0,0.05,Mobile App
+ORD0763,2025-08-30,South,Clothing,T-Shirt,2,1301.0,0.1,Mobile App
+ORD0764,2025-01-15,North,Clothing,Sneakers,1,2548.0,0.15,Mobile App
+ORD0765,2025-06-27,South,Sports,Cricket Bat,1,1288.0,0.1,Mobile App
+ORD0766,2025-10-02,North,Clothing,Jeans,4,2077.0,0.05,Marketplace
+ORD0767,2025-12-11,East,Electronics,Keyboard,1,2666.0,0.0,Marketplace
+ORD0768,2025-06-05,North,Clothing,Jeans,2,1570.0,0.1,Marketplace
+ORD0769,2025-06-05,North,Electronics,Headphones,2,3263.0,0.1,Website
+ORD0770,2025-02-07,West,Electronics,Headphones,1,1955.0,0.15,Website
+ORD0771,2025-11-06,East,Electronics,Mouse,2,2154.0,0.05,Mobile App
+ORD0772,2025-08-24,East,Clothing,Jeans,1,752.0,0.1,Mobile App
+ORD0773,2025-02-22,East,Electronics,Mouse,3,5394.0,0.15,Mobile App
+ORD0774,2025-12-13,North,Home & Kitchen,Water Bottle,1,1470.0,0.15,Marketplace
+ORD0775,2025-11-29,East,Sports,Yoga Mat,1,2957.0,0.0,Mobile App
+ORD0776,2025-07-24,South,Home & Kitchen,Water Bottle,4,2987.0,0.05,Website
+ORD0777,2025-09-08,East,Electronics,Keyboard,2,3199.0,0.0,Mobile App
+ORD0778,2025-02-18,East,Electronics,Mouse,4,5922.0,0.0,Mobile App
+ORD0779,2025-08-13,North,Electronics,Keyboard,4,5745.0,0.15,Mobile App
+ORD0780,2025-08-11,South,Beauty,Moisturizer,2,1519.0,0.05,Website
+ORD0781,2025-12-20,North,Beauty,Moisturizer,1,282.0,0.15,Marketplace
+ORD0782,2025-07-12,South,Sports,Football,1,3175.0,0.15,Marketplace
+ORD0783,2025-02-26,East,Beauty,Moisturizer,1,1760.0,0.0,Marketplace
+ORD0784,2025-03-17,South,Electronics,Headphones,3,5271.0,0.0,Website
+ORD0785,2025-11-03,West,Home & Kitchen,Mixer,3,3210.0,0.0,Website
+ORD0786,2025-07-15,North,Beauty,Face Wash,1,870.0,0.1,Marketplace
+ORD0787,2025-08-17,East,Electronics,Keyboard,1,2845.0,0.2,Website
+ORD0788,2025-01-14,North,Beauty,Face Wash,1,1362.0,0.1,Website
+ORD0789,2025-05-24,North,Electronics,Smartwatch,3,5284.0,0.05,Mobile App
+ORD0790,2025-06-01,East,Electronics,Keyboard,4,2223.0,0.1,Marketplace
+ORD0791,2025-01-23,West,Home & Kitchen,Water Bottle,2,2802.0,0.0,Mobile App
+ORD0792,2025-12-03,East,Sports,Cricket Bat,3,3284.0,0.1,Marketplace
+ORD0793,2025-07-06,South,Beauty,Shampoo,2,913.0,0.1,Marketplace
+ORD0794,2025-08-17,South,Clothing,T-Shirt,5,1575.0,0.0,Website
+ORD0795,2025-02-23,West,Clothing,Jacket,1,703.0,0.2,Marketplace
+ORD0796,2025-08-30,East,Clothing,T-Shirt,1,752.0,0.15,Marketplace
+ORD0797,2025-06-17,West,Sports,Dumbbells,3,946.0,0.1,Mobile App
+ORD0798,2025-11-23,South,Home & Kitchen,Cookware Set,1,677.0,0.15,Mobile App
+ORD0799,2025-10-04,West,Clothing,Jacket,3,2322.0,0.15,Marketplace
+ORD0800,2025-12-19,West,Beauty,Moisturizer,4,1023.0,0.05,Marketplace
+ORD0801,2025-09-01,North,Electronics,Mouse,4,917.0,0.05,Website
+ORD0802,2025-07-03,East,Beauty,Moisturizer,1,1346.0,0.0,Mobile App
+ORD0803,2025-05-02,East,Beauty,Moisturizer,1,1324.0,0.15,Mobile App
+ORD0804,2025-02-13,North,Sports,Dumbbells,2,1424.0,0.0,Website
+ORD0805,2025-07-19,East,Home & Kitchen,Mixer,2,2770.0,0.0,Marketplace
+ORD0806,2025-12-05,West,Electronics,Keyboard,2,1670.0,0.0,Marketplace
+ORD0807,2025-07-30,East,Clothing,Jacket,2,1862.0,0.05,Mobile App
+ORD0808,2025-11-21,North,Clothing,T-Shirt,3,2553.0,0.0,Website
+ORD0809,2025-12-14,West,Beauty,Shampoo,4,1653.0,0.2,Website
+ORD0810,2025-01-10,North,Electronics,Keyboard,1,1869.0,0.1,Marketplace
+ORD0811,2025-11-16,West,Beauty,Perfume,1,1160.0,0.15,Marketplace
+ORD0812,2025-06-06,North,Beauty,Moisturizer,2,456.0,0.15,Website
+ORD0813,2025-08-28,North,Home & Kitchen,Cookware Set,4,586.0,0.0,Website
+ORD0814,2025-10-20,East,Electronics,Smartwatch,1,5280.0,0.15,Marketplace
+ORD0815,2025-02-17,South,Clothing,Sneakers,2,824.0,0.1,Mobile App
+ORD0816,2025-02-28,West,Electronics,Keyboard,1,1056.0,0.0,Website
+ORD0817,2025-03-10,West,Sports,Football,3,555.0,0.15,Mobile App
+ORD0818,2025-01-02,North,Electronics,Headphones,2,1471.0,0.05,Website
+ORD0819,2025-02-12,North,Beauty,Moisturizer,1,1717.0,0.0,Mobile App
+ORD0820,2025-05-28,South,Beauty,Face Wash,1,666.0,0.0,Website
+ORD0821,2025-03-02,East,Clothing,T-Shirt,1,2249.0,0.05,Mobile App
+ORD0822,2025-06-09,North,Home & Kitchen,Bedsheet,2,1642.0,0.1,Marketplace
+ORD0823,2025-06-08,East,Sports,Football,2,3367.0,0.1,Mobile App
+ORD0824,2025-10-10,North,Electronics,Headphones,1,4610.0,0.1,Mobile App
+ORD0825,2025-02-27,East,Electronics,Smartwatch,2,5231.0,0.1,Website
+ORD0826,2025-07-08,West,Beauty,Perfume,1,2230.0,0.1,Marketplace
+ORD0827,2025-07-14,South,Clothing,Jeans,2,1693.0,0.0,Website
+ORD0828,2025-10-16,South,Home & Kitchen,Bedsheet,1,2273.0,0.0,Marketplace
+ORD0829,2025-10-02,North,Electronics,Keyboard,1,4892.0,0.0,Marketplace
+ORD0830,2025-09-11,North,Clothing,Jeans,2,2085.0,0.05,Marketplace
+ORD0831,2025-11-07,North,Beauty,Shampoo,2,906.0,0.05,Website
+ORD0832,2025-11-16,West,Sports,Football,2,2847.0,0.0,Marketplace
+ORD0833,2025-03-15,East,Sports,Dumbbells,1,3332.0,0.1,Mobile App
+ORD0834,2025-03-08,North,Clothing,T-Shirt,2,2733.0,0.15,Marketplace
+ORD0835,2025-08-07,North,Sports,Yoga Mat,1,887.0,0.05,Mobile App
+ORD0836,2025-05-02,East,Home & Kitchen,Bedsheet,2,3700.0,0.15,Mobile App
+ORD0837,2025-05-22,West,Home & Kitchen,Mixer,1,2898.0,0.05,Website
+ORD0838,2025-11-21,South,Sports,Cricket Bat,3,1940.0,0.0,Marketplace
+ORD0839,2025-02-21,South,Electronics,Mouse,1,1271.0,0.05,Website
+ORD0840,2025-11-23,West,Beauty,Shampoo,2,1854.0,0.15,Marketplace
+ORD0841,2025-05-12,South,Sports,Yoga Mat,1,1636.0,0.0,Website
+ORD0842,2025-06-10,North,Electronics,Headphones,1,2305.0,0.15,Website
+ORD0843,2025-11-17,South,Sports,Football,4,2023.0,0.05,Website
+ORD0844,2025-08-30,West,Home & Kitchen,Water Bottle,1,1895.0,0.1,Website
+ORD0845,2025-03-26,East,Sports,Cricket Bat,1,2750.0,0.05,Mobile App
+ORD0846,2025-01-17,West,Sports,Yoga Mat,1,3037.0,0.2,Website
+ORD0847,2025-09-21,North,Beauty,Moisturizer,2,1427.0,0.1,Marketplace
+ORD0848,2025-12-21,North,Sports,Yoga Mat,2,2515.0,0.1,Marketplace
+ORD0849,2025-01-19,West,Electronics,Smartwatch,2,3882.0,0.0,Mobile App
+ORD0850,2025-10-05,North,Electronics,Keyboard,1,3167.0,0.05,Website
+ORD0851,2025-01-01,West,Electronics,Smartwatch,2,4888.0,0.05,Mobile App
+ORD0852,2025-01-25,South,Electronics,Smartwatch,1,5584.0,0.0,Website
+ORD0853,2025-02-07,North,Home & Kitchen,Cookware Set,3,1352.0,0.1,Marketplace
+ORD0854,2025-11-24,West,Home & Kitchen,Mixer,1,3035.0,0.05,Website
+ORD0855,2025-02-08,East,Beauty,Face Wash,2,738.0,0.15,Website
+ORD0856,2025-02-23,South,Electronics,Mouse,1,2914.0,0.1,Website
+ORD0857,2025-07-20,West,Sports,Dumbbells,1,3433.0,0.0,Mobile App
+ORD0858,2025-09-17,North,Clothing,T-Shirt,3,2368.0,0.1,Website
+ORD0859,2025-08-01,South,Sports,Yoga Mat,2,588.0,0.0,Mobile App
+ORD0860,2025-06-03,South,Sports,Football,3,926.0,0.2,Marketplace
+ORD0861,2025-08-20,East,Electronics,Headphones,1,1568.0,0.1,Website
+ORD0862,2025-05-27,East,Clothing,Jacket,1,2331.0,0.1,Marketplace
+ORD0863,2025-01-05,North,Electronics,Headphones,2,2188.0,0.1,Mobile App
+ORD0864,2025-07-30,East,Home & Kitchen,Bedsheet,1,2786.0,0.1,Marketplace
+ORD0865,2025-01-27,South,Electronics,Headphones,1,1302.0,0.2,Mobile App
+ORD0866,2025-01-22,West,Clothing,T-Shirt,2,1829.0,0.0,Website
+ORD0867,2025-11-20,East,Clothing,Sneakers,1,1706.0,0.05,Website
+ORD0868,2025-04-22,West,Clothing,Jeans,1,1101.0,0.0,Website
+ORD0869,2025-07-08,South,Clothing,Jacket,1,2981.0,0.0,Mobile App
+ORD0870,2025-12-11,North,Electronics,Mouse,1,4616.0,0.1,Mobile App
+ORD0871,2025-07-18,North,Clothing,Sneakers,1,1792.0,0.15,Mobile App
+ORD0872,2025-01-05,South,Home & Kitchen,Mixer,2,2988.0,0.0,Marketplace
+ORD0873,2025-10-08,West,Clothing,Jacket,2,1664.0,0.0,Marketplace
+ORD0874,2025-08-22,East,Home & Kitchen,Cookware Set,4,2338.0,0.2,Marketplace
+ORD0875,2025-01-24,North,Beauty,Face Wash,1,2098.0,0.0,Website
+ORD0876,2025-02-13,East,Clothing,T-Shirt,1,2392.0,0.15,Marketplace
+ORD0877,2025-12-19,East,Clothing,T-Shirt,1,724.0,0.1,Website
+ORD0878,2025-02-04,East,Home & Kitchen,Bedsheet,2,1273.0,0.15,Website
+ORD0879,2025-07-10,East,Beauty,Face Wash,1,1387.0,0.0,Website
+ORD0880,2025-06-12,East,Home & Kitchen,Mixer,4,781.0,0.05,Mobile App
+ORD0881,2025-10-23,East,Sports,Dumbbells,1,2426.0,0.1,Marketplace
+ORD0882,2025-07-03,West,Sports,Cricket Bat,2,1091.0,0.0,Website
+ORD0883,2025-02-10,West,Beauty,Perfume,1,1537.0,0.0,Marketplace
+ORD0884,2025-01-26,East,Electronics,Keyboard,3,3215.0,0.05,Mobile App
+ORD0885,2025-08-29,North,Electronics,Mouse,3,3390.0,0.1,Marketplace
+ORD0886,2025-06-12,South,Home & Kitchen,Water Bottle,2,3830.0,0.05,Website
+ORD0887,2025-08-03,West,Home & Kitchen,Bedsheet,1,3152.0,0.0,Marketplace
+ORD0888,2025-07-20,North,Home & Kitchen,Water Bottle,1,2192.0,0.1,Mobile App
+ORD0889,2025-02-20,North,Sports,Football,2,915.0,0.0,Marketplace
+ORD0890,2025-03-20,South,Electronics,Keyboard,3,3470.0,0.2,Website
+ORD0891,2025-04-15,North,Home & Kitchen,Bedsheet,1,863.0,0.1,Website
+ORD0892,2025-09-15,West,Electronics,Headphones,4,5053.0,0.1,Marketplace
+ORD0893,2025-12-14,East,Clothing,Jacket,2,1142.0,0.1,Mobile App
+ORD0894,2025-02-24,North,Home & Kitchen,Cookware Set,3,1235.0,0.0,Mobile App
+ORD0895,2025-10-26,East,Sports,Cricket Bat,4,758.0,0.15,Website
+ORD0896,2025-04-01,East,Electronics,Headphones,1,1096.0,0.1,Mobile App
+ORD0897,2025-06-27,North,Sports,Football,3,1215.0,0.1,Mobile App
+ORD0898,2025-05-19,North,Clothing,Jacket,1,1354.0,0.0,Website
+ORD0899,2025-05-10,North,Clothing,Sneakers,2,1315.0,0.1,Mobile App
+ORD0900,2025-01-31,South,Beauty,Face Wash,2,377.0,0.0,Mobile App
+ORD0901,2025-11-04,East,Beauty,Face Wash,1,2445.0,0.05,Mobile App
+ORD0902,2025-03-23,West,Clothing,T-Shirt,1,2790.0,0.15,Marketplace
+ORD0903,2025-02-02,South,Clothing,Jacket,5,1261.0,0.0,Website
+ORD0904,2025-11-15,North,Home & Kitchen,Mixer,3,994.0,0.15,Website
+ORD0905,2025-06-24,East,Home & Kitchen,Cookware Set,1,1899.0,0.05,Website
+ORD0906,2025-03-16,South,Sports,Dumbbells,1,1261.0,0.0,Website
+ORD0907,2025-04-03,North,Clothing,Jeans,2,2076.0,0.05,Marketplace
+ORD0908,2025-11-22,South,Home & Kitchen,Mixer,3,1887.0,0.05,Mobile App
+ORD0909,2025-07-07,South,Sports,Dumbbells,1,2343.0,0.05,Marketplace
+ORD0910,2025-04-25,North,Electronics,Mouse,3,1131.0,0.1,Mobile App
+ORD0911,2025-04-20,South,Beauty,Moisturizer,2,1199.0,0.0,Marketplace
+ORD0912,2025-11-20,North,Clothing,Jacket,1,908.0,0.2,Marketplace
+ORD0913,2025-01-05,South,Sports,Football,4,892.0,0.1,Website
+ORD0914,2025-05-05,South,Beauty,Perfume,1,1684.0,0.15,Website
+ORD0915,2025-11-15,East,Home & Kitchen,Cookware Set,1,853.0,0.15,Website
+ORD0916,2025-11-26,South,Home & Kitchen,Bedsheet,2,1034.0,0.0,Mobile App
+ORD0917,2025-02-23,East,Home & Kitchen,Cookware Set,3,1649.0,0.0,Marketplace
+ORD0918,2025-05-09,West,Home & Kitchen,Cookware Set,1,681.0,0.15,Website
+ORD0919,2025-11-08,West,Home & Kitchen,Bedsheet,1,634.0,0.2,Website
+ORD0920,2025-08-06,North,Electronics,Headphones,1,3739.0,0.0,Mobile App
+ORD0921,2025-01-13,South,Sports,Yoga Mat,2,2324.0,0.15,Website
+ORD0922,2025-07-31,East,Clothing,Jeans,1,818.0,0.0,Website
+ORD0923,2025-11-13,South,Sports,Dumbbells,2,767.0,0.1,Website
+ORD0924,2025-03-27,East,Clothing,Jacket,1,1238.0,0.0,Mobile App
+ORD0925,2025-02-28,South,Beauty,Shampoo,1,1015.0,0.05,Website
+ORD0926,2025-02-23,East,Beauty,Moisturizer,1,2065.0,0.05,Website
+ORD0927,2025-06-03,West,Home & Kitchen,Mixer,2,2315.0,0.0,Website
+ORD0928,2025-12-23,West,Electronics,Mouse,3,5547.0,0.1,Website
+ORD0929,2025-04-05,North,Beauty,Moisturizer,3,937.0,0.05,Website
+ORD0930,2025-03-02,South,Sports,Yoga Mat,1,638.0,0.0,Mobile App
+ORD0931,2025-09-09,West,Sports,Dumbbells,2,1592.0,0.05,Mobile App
+ORD0932,2025-02-16,North,Home & Kitchen,Mixer,2,2294.0,0.1,Website
+ORD0933,2025-06-03,North,Beauty,Moisturizer,1,592.0,0.2,Mobile App
+ORD0934,2025-12-13,West,Clothing,Jacket,1,2858.0,0.15,Marketplace
+ORD0935,2025-12-22,West,Electronics,Keyboard,1,3368.0,0.15,Marketplace
+ORD0936,2025-01-17,South,Sports,Cricket Bat,1,1083.0,0.0,Website
+ORD0937,2025-05-14,West,Electronics,Keyboard,3,3311.0,0.0,Marketplace
+ORD0938,2025-06-30,North,Clothing,Sneakers,1,755.0,0.0,Mobile App
+ORD0939,2025-12-14,South,Home & Kitchen,Mixer,5,1823.0,0.1,Website
+ORD0940,2025-04-09,South,Beauty,Face Wash,2,557.0,0.1,Mobile App
+ORD0941,2025-05-20,North,Clothing,Jeans,1,2774.0,0.1,Mobile App
+ORD0942,2025-10-07,East,Beauty,Moisturizer,5,428.0,0.1,Marketplace
+ORD0943,2025-06-19,East,Beauty,Shampoo,3,553.0,0.05,Website
+ORD0944,2025-02-07,East,Sports,Cricket Bat,1,3112.0,0.0,Website
+ORD0945,2025-09-13,East,Beauty,Shampoo,5,1581.0,0.1,Website
+ORD0946,2025-02-20,East,Home & Kitchen,Water Bottle,2,1877.0,0.0,Website
+ORD0947,2025-02-01,West,Sports,Dumbbells,3,2555.0,0.0,Mobile App
+ORD0948,2025-12-14,North,Sports,Football,1,2280.0,0.0,Mobile App
+ORD0949,2025-05-15,East,Sports,Dumbbells,2,948.0,0.1,Website
+ORD0950,2025-07-01,East,Home & Kitchen,Bedsheet,4,487.0,0.1,Mobile App
+ORD0951,2025-10-27,South,Home & Kitchen,Mixer,1,1598.0,0.0,Website
+ORD0952,2025-01-09,West,Home & Kitchen,Mixer,2,3446.0,0.05,Marketplace
+ORD0953,2025-09-14,West,Beauty,Face Wash,1,1006.0,0.15,Mobile App
+ORD0954,2025-09-03,North,Beauty,Perfume,2,1368.0,0.15,Marketplace
+ORD0955,2025-05-19,West,Home & Kitchen,Cookware Set,1,3877.0,0.15,Marketplace
+ORD0956,2025-06-28,West,Clothing,Jacket,1,2604.0,0.05,Mobile App
+ORD0957,2025-01-21,East,Sports,Yoga Mat,1,1468.0,0.05,Website
+ORD0958,2025-04-02,North,Electronics,Smartwatch,1,3792.0,0.0,Mobile App
+ORD0959,2025-05-23,South,Beauty,Face Wash,2,1505.0,0.15,Marketplace
+ORD0960,2025-04-03,North,Beauty,Face Wash,1,483.0,0.0,Website
+ORD0961,2025-09-12,North,Beauty,Shampoo,4,1533.0,0.0,Website
+ORD0962,2025-11-25,West,Beauty,Shampoo,1,917.0,0.1,Marketplace
+ORD0963,2025-09-16,South,Electronics,Headphones,2,1206.0,0.15,Marketplace
+ORD0964,2025-10-09,North,Sports,Football,1,1897.0,0.05,Marketplace
+ORD0965,2025-07-03,North,Clothing,Jacket,3,2015.0,0.0,Mobile App
+ORD0966,2025-03-13,South,Beauty,Face Wash,1,2043.0,0.15,Mobile App
+ORD0967,2025-05-26,West,Home & Kitchen,Mixer,1,1530.0,0.2,Mobile App
+ORD0968,2025-06-15,West,Sports,Yoga Mat,3,2658.0,0.0,Website
+ORD0969,2025-11-29,West,Home & Kitchen,Bedsheet,2,2842.0,0.15,Website
+ORD0970,2025-09-07,West,Beauty,Face Wash,2,2089.0,0.1,Website
+ORD0971,2025-05-24,South,Home & Kitchen,Water Bottle,1,3549.0,0.05,Website
+ORD0972,2025-06-15,North,Clothing,Jacket,5,686.0,0.1,Marketplace
+ORD0973,2025-02-24,West,Clothing,Jeans,1,674.0,0.0,Marketplace
+ORD0974,2025-11-02,West,Clothing,Jacket,2,832.0,0.1,Marketplace
+ORD0975,2025-05-10,East,Beauty,Moisturizer,1,1955.0,0.1,Mobile App
+ORD0976,2025-09-23,South,Electronics,Keyboard,4,4619.0,0.15,Mobile App
+ORD0977,2025-04-11,South,Electronics,Headphones,1,1772.0,0.0,Mobile App
+ORD0978,2025-06-14,West,Clothing,Sneakers,1,1467.0,0.1,Website
+ORD0979,2025-01-12,East,Beauty,Face Wash,2,2010.0,0.15,Website
+ORD0980,2025-10-03,West,Electronics,Mouse,1,3865.0,0.15,Website
+ORD0981,2025-09-11,East,Beauty,Moisturizer,1,1237.0,0.05,Mobile App
+ORD0982,2025-12-05,South,Sports,Football,1,1078.0,0.15,Website
+ORD0983,2025-10-31,East,Electronics,Keyboard,3,5973.0,0.1,Marketplace
+ORD0984,2025-03-26,South,Sports,Cricket Bat,2,1780.0,0.0,Website
+ORD0985,2025-09-18,North,Electronics,Smartwatch,1,2394.0,0.0,Mobile App
+ORD0986,2025-10-06,North,Beauty,Shampoo,1,790.0,0.05,Mobile App
+ORD0987,2025-09-07,West,Home & Kitchen,Bedsheet,1,660.0,0.05,Mobile App
+ORD0988,2025-03-29,West,Beauty,Shampoo,2,864.0,0.1,Mobile App
+ORD0989,2025-02-02,West,Sports,Yoga Mat,1,1601.0,0.1,Website
+ORD0990,2025-02-23,South,Beauty,Shampoo,2,2153.0,0.0,Mobile App
+ORD0991,2025-10-01,East,Home & Kitchen,Water Bottle,1,1732.0,0.0,Website
+ORD0992,2025-07-13,West,Sports,Yoga Mat,3,3025.0,0.0,Mobile App
+ORD0993,2025-12-08,North,Sports,Football,2,2301.0,0.15,Marketplace
+ORD0994,2025-04-04,East,Electronics,Headphones,4,4263.0,0.0,Marketplace
+ORD0995,2025-11-24,East,Clothing,Jeans,3,2031.0,0.15,Website
+ORD0996,2025-02-28,East,Sports,Football,2,2010.0,0.15,Marketplace
+ORD0997,2025-12-01,West,Clothing,Jacket,1,2660.0,0.0,Mobile App
+ORD0998,2025-08-19,West,Beauty,Face Wash,1,667.0,0.15,Website
+ORD0999,2025-03-19,South,Electronics,Mouse,2,2868.0,0.05,Website
+ORD1000,2025-09-11,East,Beauty,Face Wash,1,1407.0,0.0,Website
+ORD0121,2025-08-29,South,Beauty,Face Wash,2,475.0,0.0,Marketplace
+ORD0351,2025-01-18,South,Clothing,Jacket,2,2541.0,0.1,Marketplace
+ORD0801,2025-09-01,North,Electronics,Mouse,4,917.0,0.05,Website
